@@ -487,6 +487,9 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 
 ---
 
+Built with ❤️ by [Aditya Tiwari]
+(https://github.com/Aditya-9753)
+
 <div align="center">
 
 Built with ❤️ using FastAPI, React, and the power of NLP
