@@ -1,0 +1,1320 @@
+[
+  {
+    "role": "Junior Software Developer",
+    "job_id": "IND_JUNIOR_DEV_001",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Junior developer role for candidates with 1-3 years of experience, capable of independently handling modules, writing scalable code, and contributing to production-level applications.",
+    "required_skills": [
+      "python",
+      "javascript",
+      "git",
+      "sql",
+      "html",
+      "css",
+      "django",
+      "flask",
+      "rest api",
+      "unit testing",
+      "agile"
+    ],
+    "preferred_skills": [
+      "system architecture",
+      "cloud computing",
+      "graphql",
+      "nosql",
+      "ci/cd understanding"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Docker",
+      "Postman",
+      "Git",
+      "Jira"
+    ],
+    "experience": {
+      "min_years": 1,
+      "max_years": 3,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Write robust, scalable, and secure software applications",
+      "Participate in comprehensive code reviews and architecture planning",
+      "Debug complex production issues and performance bottlenecks",
+      "Collaborate dynamically across multidisciplinary agile teams",
+      "Collaborate with cross-functional teams"
+    ],
+    "key_competencies": [
+      "Logical reasoning",
+      "Software engineering principles",
+      "Code modularity",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Ownership mindset",
+      "Communication skills",
+      "Time management",
+      "Adaptability",
+      "Team collaboration"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2,
+      "preferred_projects": 4,
+      "project_types": [
+        "Production-level applications",
+        "REST API projects",
+        "Full-stack projects",
+        "Freelance or internship projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "skills_match": 45,
+      "projects": 20,
+      "experience": 15,
+      "education": 5,
+      "certifications": 5,
+      "system_design": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 400000,
+      "max": 1200000,
+      "currency": "INR",
+      "lpa": "4-12 LPA"
+    },
+    "benefits": [
+      "Health insurance",
+      "Paid leaves",
+      "Flexible working hours",
+      "Remote work options",
+      "Learning & development budget"
+    ],
+    "growth_path": [
+      "Mid-level Developer (2-3 years)",
+      "Senior Developer (3-5 years)",
+      "Technical Lead",
+      "Engineering Manager"
+    ],
+    "certifications_helpful": [
+      "AWS Certified Developer - Associate",
+      "Certified Scrum Master",
+      "Oracle Certified Java Programmer",
+      "Microsoft Azure Developer Associate"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "DSA / Coding Round",
+      "Technical Interview (Project + Backend/Frontend)",
+      "System Design Basics Round",
+      "HR Interview"
+    ],
+    "keywords_for_matching": [
+      "junior developer",
+      "software engineer 1-3 years",
+      "sde1",
+      "backend developer junior",
+      "full stack junior developer"
+    ],
+    "performance_metrics": [
+      "Code quality",
+      "Bug resolution time",
+      "Feature delivery speed",
+      "Test coverage",
+      "Team collaboration"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Junior - Frontend Developer",
+    "job_id": "IND_F5645716",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Junior developer role for candidates with 1-3 years of experience, capable of independently handling modules, writing scalable code, and contributing to production-level applications.",
+    "required_skills": [
+      "javascript",
+      "react",
+      "html",
+      "css",
+      "vue",
+      "frontend architecture",
+      "agile"
+    ],
+    "preferred_skills": [
+      "typescript",
+      "next.js",
+      "tailwind css",
+      "webpack",
+      "jest",
+      "web performance"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Figma",
+      "Chrome DevTools",
+      "npm",
+      "Postman",
+      "Lighthouse"
+    ],
+    "experience": {
+      "min_years": 1,
+      "max_years": 3,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Develop user-facing responsive features",
+      "Build reusable frontend components",
+      "Ensure technical feasibility of UI/UX designs",
+      "Optimize client-side application for maximum speed",
+      "Collaborate with cross-functional teams"
+    ],
+    "key_competencies": [
+      "Pixel-perfect attention to detail",
+      "User-centric mindset",
+      "Cross-browser compatibility",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Ownership mindset",
+      "Communication skills",
+      "Time management",
+      "Adaptability",
+      "Team collaboration"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2,
+      "preferred_projects": 4,
+      "project_types": [
+        "Production-level applications",
+        "REST API projects",
+        "Full-stack projects",
+        "Freelance or internship projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "skills_match": 45,
+      "projects": 20,
+      "experience": 15,
+      "education": 5,
+      "certifications": 5,
+      "system_design": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 400000,
+      "max": 1200000,
+      "currency": "INR",
+      "lpa": "4-12 LPA"
+    },
+    "benefits": [
+      "Health insurance",
+      "Paid leaves",
+      "Flexible working hours",
+      "Remote work options",
+      "Learning & development budget"
+    ],
+    "growth_path": [
+      "Mid-level Developer (2-3 years)",
+      "Senior Developer (3-5 years)",
+      "Technical Lead",
+      "Engineering Manager"
+    ],
+    "certifications_helpful": [
+      "AWS Certified Developer - Associate",
+      "Certified Scrum Master",
+      "Oracle Certified Java Programmer",
+      "Microsoft Azure Developer Associate"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "DSA / Coding Round",
+      "Technical Interview (Project + Backend/Frontend)",
+      "System Design Basics Round",
+      "HR Interview"
+    ],
+    "keywords_for_matching": [
+      "frontend developer",
+      "junior",
+      "hiring",
+      "javascript",
+      "react"
+    ],
+    "performance_metrics": [
+      "Code quality",
+      "Bug resolution time",
+      "Feature delivery speed",
+      "Test coverage",
+      "Team collaboration"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Junior - Backend Engineer",
+    "job_id": "IND_8B9C6A17",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Junior developer role for candidates with 1-3 years of experience, capable of independently handling modules, writing scalable code, and contributing to production-level applications.",
+    "required_skills": [
+      "python",
+      "java",
+      "node.js",
+      "sql",
+      "apis",
+      "system design",
+      "agile"
+    ],
+    "preferred_skills": [
+      "golang",
+      "rust",
+      "grpc",
+      "graphql",
+      "redis",
+      "kafka",
+      "elasticsearch"
+    ],
+    "tools_and_technologies": [
+      "IntelliJ/PyCharm",
+      "Docker",
+      "Postman",
+      "AWS/Azure Config",
+      "Datadog",
+      "Swagger"
+    ],
+    "experience": {
+      "min_years": 1,
+      "max_years": 3,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Design and build scalable RESTful APIs",
+      "Optimize complex database queries",
+      "Implement robust security and data protection",
+      "Integrate data storage and caching solutions",
+      "Collaborate with cross-functional teams"
+    ],
+    "key_competencies": [
+      "System design",
+      "Performance optimization",
+      "Scalability planning",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Ownership mindset",
+      "Communication skills",
+      "Time management",
+      "Adaptability",
+      "Team collaboration"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2,
+      "preferred_projects": 4,
+      "project_types": [
+        "Production-level applications",
+        "REST API projects",
+        "Full-stack projects",
+        "Freelance or internship projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "skills_match": 45,
+      "projects": 20,
+      "experience": 15,
+      "education": 5,
+      "certifications": 5,
+      "system_design": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 400000,
+      "max": 1200000,
+      "currency": "INR",
+      "lpa": "4-12 LPA"
+    },
+    "benefits": [
+      "Health insurance",
+      "Paid leaves",
+      "Flexible working hours",
+      "Remote work options",
+      "Learning & development budget"
+    ],
+    "growth_path": [
+      "Mid-level Developer (2-3 years)",
+      "Senior Developer (3-5 years)",
+      "Technical Lead",
+      "Engineering Manager"
+    ],
+    "certifications_helpful": [
+      "AWS Certified Developer - Associate",
+      "Certified Scrum Master",
+      "Oracle Certified Java Programmer",
+      "Microsoft Azure Developer Associate"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "DSA / Coding Round",
+      "Technical Interview (Project + Backend/Frontend)",
+      "System Design Basics Round",
+      "HR Interview"
+    ],
+    "keywords_for_matching": [
+      "backend engineer",
+      "junior",
+      "hiring",
+      "python",
+      "java"
+    ],
+    "performance_metrics": [
+      "Code quality",
+      "Bug resolution time",
+      "Feature delivery speed",
+      "Test coverage",
+      "Team collaboration"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Junior - Data Scientist",
+    "job_id": "IND_4D9335A2",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Junior developer role for candidates with 1-3 years of experience, capable of independently handling modules, writing scalable code, and contributing to production-level applications.",
+    "required_skills": [
+      "python",
+      "machine learning",
+      "sql",
+      "pandas",
+      "data analysis",
+      "agile"
+    ],
+    "preferred_skills": [
+      "tensorflow",
+      "pytorch",
+      "hadoop",
+      "spark",
+      "nlp",
+      "computer vision"
+    ],
+    "tools_and_technologies": [
+      "Jupyter",
+      "Tableau",
+      "AWS SageMaker",
+      "Git",
+      "PowerBI"
+    ],
+    "experience": {
+      "min_years": 1,
+      "max_years": 3,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Build and deploy predictive machine learning models",
+      "Analyze large amounts of data to discover trends",
+      "Present information using data visualization techniques",
+      "Propose solutions and strategies to business challenges",
+      "Collaborate with cross-functional teams"
+    ],
+    "key_competencies": [
+      "Analytical thinking",
+      "Mathematical aptitude",
+      "Statistical modeling",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Ownership mindset",
+      "Communication skills",
+      "Time management",
+      "Adaptability",
+      "Team collaboration"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2,
+      "preferred_projects": 4,
+      "project_types": [
+        "Production-level applications",
+        "REST API projects",
+        "Full-stack projects",
+        "Freelance or internship projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "skills_match": 45,
+      "projects": 20,
+      "experience": 15,
+      "education": 5,
+      "certifications": 5,
+      "system_design": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 400000,
+      "max": 1200000,
+      "currency": "INR",
+      "lpa": "4-12 LPA"
+    },
+    "benefits": [
+      "Health insurance",
+      "Paid leaves",
+      "Flexible working hours",
+      "Remote work options",
+      "Learning & development budget"
+    ],
+    "growth_path": [
+      "Mid-level Developer (2-3 years)",
+      "Senior Developer (3-5 years)",
+      "Technical Lead",
+      "Engineering Manager"
+    ],
+    "certifications_helpful": [
+      "AWS Certified Developer - Associate",
+      "Certified Scrum Master",
+      "Oracle Certified Java Programmer",
+      "Microsoft Azure Developer Associate"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "DSA / Coding Round",
+      "Technical Interview (Project + Backend/Frontend)",
+      "System Design Basics Round",
+      "HR Interview"
+    ],
+    "keywords_for_matching": [
+      "data scientist",
+      "junior",
+      "hiring",
+      "python",
+      "machine learning"
+    ],
+    "performance_metrics": [
+      "Code quality",
+      "Bug resolution time",
+      "Feature delivery speed",
+      "Test coverage",
+      "Team collaboration"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Junior - QA Automation Engineer",
+    "job_id": "IND_BD40496C",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Junior developer role for candidates with 1-3 years of experience, capable of independently handling modules, writing scalable code, and contributing to production-level applications.",
+    "required_skills": [
+      "selenium",
+      "cypress",
+      "automation",
+      "testing",
+      "quality assurance",
+      "agile"
+    ],
+    "preferred_skills": [
+      "appium",
+      "jmeter",
+      "jenkins",
+      "python scripting",
+      "api testing"
+    ],
+    "tools_and_technologies": [
+      "Selenium",
+      "Jira",
+      "Postman",
+      "Cypress",
+      "TestRail"
+    ],
+    "experience": {
+      "min_years": 1,
+      "max_years": 3,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Design test automation frameworks",
+      "Write and execute automated UI & API test scripts",
+      "Identify, record and rigorously document bugs",
+      "Perform end-to-end regression testing",
+      "Collaborate with cross-functional teams"
+    ],
+    "key_competencies": [
+      "Attention to detail",
+      "Quality-first mindset",
+      "Boundary testing",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Ownership mindset",
+      "Communication skills",
+      "Time management",
+      "Adaptability",
+      "Team collaboration"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2,
+      "preferred_projects": 4,
+      "project_types": [
+        "Production-level applications",
+        "REST API projects",
+        "Full-stack projects",
+        "Freelance or internship projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "skills_match": 45,
+      "projects": 20,
+      "experience": 15,
+      "education": 5,
+      "certifications": 5,
+      "system_design": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 400000,
+      "max": 1200000,
+      "currency": "INR",
+      "lpa": "4-12 LPA"
+    },
+    "benefits": [
+      "Health insurance",
+      "Paid leaves",
+      "Flexible working hours",
+      "Remote work options",
+      "Learning & development budget"
+    ],
+    "growth_path": [
+      "Mid-level Developer (2-3 years)",
+      "Senior Developer (3-5 years)",
+      "Technical Lead",
+      "Engineering Manager"
+    ],
+    "certifications_helpful": [
+      "AWS Certified Developer - Associate",
+      "Certified Scrum Master",
+      "Oracle Certified Java Programmer",
+      "Microsoft Azure Developer Associate"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "DSA / Coding Round",
+      "Technical Interview (Project + Backend/Frontend)",
+      "System Design Basics Round",
+      "HR Interview"
+    ],
+    "keywords_for_matching": [
+      "qa automation engineer",
+      "junior",
+      "hiring",
+      "selenium",
+      "cypress"
+    ],
+    "performance_metrics": [
+      "Code quality",
+      "Bug resolution time",
+      "Feature delivery speed",
+      "Test coverage",
+      "Team collaboration"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Junior - DevOps Engineer",
+    "job_id": "IND_B240B0B0",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Junior developer role for candidates with 1-3 years of experience, capable of independently handling modules, writing scalable code, and contributing to production-level applications.",
+    "required_skills": [
+      "aws",
+      "docker",
+      "kubernetes",
+      "ci/cd",
+      "linux",
+      "agile"
+    ],
+    "preferred_skills": [
+      "terraform",
+      "ansible",
+      "prometheus",
+      "grafana",
+      "bash scripting"
+    ],
+    "tools_and_technologies": [
+      "Jenkins",
+      "Kubernetes",
+      "AWS/GCP/Azure",
+      "Docker",
+      "GitLab CI"
+    ],
+    "experience": {
+      "min_years": 1,
+      "max_years": 3,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Manage CI/CD deployment pipelines",
+      "Monitor core infrastructure health",
+      "Automate complex provisioning processes",
+      "Ensure strict system security and maximum uptime",
+      "Collaborate with cross-functional teams"
+    ],
+    "key_competencies": [
+      "Process automation",
+      "Infrastructure management",
+      "Reliability engineering",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Ownership mindset",
+      "Communication skills",
+      "Time management",
+      "Adaptability",
+      "Team collaboration"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2,
+      "preferred_projects": 4,
+      "project_types": [
+        "Production-level applications",
+        "REST API projects",
+        "Full-stack projects",
+        "Freelance or internship projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "skills_match": 45,
+      "projects": 20,
+      "experience": 15,
+      "education": 5,
+      "certifications": 5,
+      "system_design": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 400000,
+      "max": 1200000,
+      "currency": "INR",
+      "lpa": "4-12 LPA"
+    },
+    "benefits": [
+      "Health insurance",
+      "Paid leaves",
+      "Flexible working hours",
+      "Remote work options",
+      "Learning & development budget"
+    ],
+    "growth_path": [
+      "Mid-level Developer (2-3 years)",
+      "Senior Developer (3-5 years)",
+      "Technical Lead",
+      "Engineering Manager"
+    ],
+    "certifications_helpful": [
+      "AWS Certified Developer - Associate",
+      "Certified Scrum Master",
+      "Oracle Certified Java Programmer",
+      "Microsoft Azure Developer Associate"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "DSA / Coding Round",
+      "Technical Interview (Project + Backend/Frontend)",
+      "System Design Basics Round",
+      "HR Interview"
+    ],
+    "keywords_for_matching": [
+      "devops engineer",
+      "junior",
+      "hiring",
+      "aws",
+      "docker"
+    ],
+    "performance_metrics": [
+      "Code quality",
+      "Bug resolution time",
+      "Feature delivery speed",
+      "Test coverage",
+      "Team collaboration"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Junior - Product Manager",
+    "job_id": "IND_80AFD511",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Junior developer role for candidates with 1-3 years of experience, capable of independently handling modules, writing scalable code, and contributing to production-level applications.",
+    "required_skills": [
+      "agile",
+      "scrum",
+      "product strategy",
+      "jira",
+      "communication",
+      "agile"
+    ],
+    "preferred_skills": [
+      "data analytics",
+      "b2b product scaling",
+      "growth hacking",
+      "ux principles"
+    ],
+    "tools_and_technologies": [
+      "Jira",
+      "Confluence",
+      "Mixpanel",
+      "Figma",
+      "Notion"
+    ],
+    "experience": {
+      "min_years": 1,
+      "max_years": 3,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Define product strategy and roadmap timelines",
+      "Gather and prioritize strict product requirements",
+      "Work closely with engineering, marketing and support",
+      "Ensure product delivery aligns with core business goals",
+      "Collaborate with cross-functional teams"
+    ],
+    "key_competencies": [
+      "Strategic thinking",
+      "Cross-functional leadership",
+      "Stakeholder management",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Ownership mindset",
+      "Communication skills",
+      "Time management",
+      "Adaptability",
+      "Team collaboration"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2,
+      "preferred_projects": 4,
+      "project_types": [
+        "Production-level applications",
+        "REST API projects",
+        "Full-stack projects",
+        "Freelance or internship projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "skills_match": 45,
+      "projects": 20,
+      "experience": 15,
+      "education": 5,
+      "certifications": 5,
+      "system_design": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 400000,
+      "max": 1200000,
+      "currency": "INR",
+      "lpa": "4-12 LPA"
+    },
+    "benefits": [
+      "Health insurance",
+      "Paid leaves",
+      "Flexible working hours",
+      "Remote work options",
+      "Learning & development budget"
+    ],
+    "growth_path": [
+      "Mid-level Developer (2-3 years)",
+      "Senior Developer (3-5 years)",
+      "Technical Lead",
+      "Engineering Manager"
+    ],
+    "certifications_helpful": [
+      "AWS Certified Developer - Associate",
+      "Certified Scrum Master",
+      "Oracle Certified Java Programmer",
+      "Microsoft Azure Developer Associate"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "DSA / Coding Round",
+      "Technical Interview (Project + Backend/Frontend)",
+      "System Design Basics Round",
+      "HR Interview"
+    ],
+    "keywords_for_matching": [
+      "product manager",
+      "junior",
+      "hiring",
+      "agile",
+      "scrum"
+    ],
+    "performance_metrics": [
+      "Code quality",
+      "Bug resolution time",
+      "Feature delivery speed",
+      "Test coverage",
+      "Team collaboration"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Junior - UI/UX Designer",
+    "job_id": "IND_3F394E3C",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Junior developer role for candidates with 1-3 years of experience, capable of independently handling modules, writing scalable code, and contributing to production-level applications.",
+    "required_skills": [
+      "figma",
+      "wireframing",
+      "prototyping",
+      "user research",
+      "agile"
+    ],
+    "preferred_skills": [
+      "interaction design",
+      "adobe creative suite",
+      "user testing",
+      "information architecture"
+    ],
+    "tools_and_technologies": [
+      "Figma",
+      "Sketch",
+      "InVision",
+      "Miro",
+      "Zeplin"
+    ],
+    "experience": {
+      "min_years": 1,
+      "max_years": 3,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Create intuitive, user-centered application designs",
+      "Design rich wireframes and interactive prototypes",
+      "Conduct iterative user research and usability testing",
+      "Collaborate with frontend developers to ensure design fidelity",
+      "Collaborate with cross-functional teams"
+    ],
+    "key_competencies": [
+      "Empathy for users",
+      "Visual design instinct",
+      "Spatial awareness",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Ownership mindset",
+      "Communication skills",
+      "Time management",
+      "Adaptability",
+      "Team collaboration"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2,
+      "preferred_projects": 4,
+      "project_types": [
+        "Production-level applications",
+        "REST API projects",
+        "Full-stack projects",
+        "Freelance or internship projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "skills_match": 45,
+      "projects": 20,
+      "experience": 15,
+      "education": 5,
+      "certifications": 5,
+      "system_design": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 400000,
+      "max": 1200000,
+      "currency": "INR",
+      "lpa": "4-12 LPA"
+    },
+    "benefits": [
+      "Health insurance",
+      "Paid leaves",
+      "Flexible working hours",
+      "Remote work options",
+      "Learning & development budget"
+    ],
+    "growth_path": [
+      "Mid-level Developer (2-3 years)",
+      "Senior Developer (3-5 years)",
+      "Technical Lead",
+      "Engineering Manager"
+    ],
+    "certifications_helpful": [
+      "AWS Certified Developer - Associate",
+      "Certified Scrum Master",
+      "Oracle Certified Java Programmer",
+      "Microsoft Azure Developer Associate"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "DSA / Coding Round",
+      "Technical Interview (Project + Backend/Frontend)",
+      "System Design Basics Round",
+      "HR Interview"
+    ],
+    "keywords_for_matching": [
+      "ui/ux designer",
+      "junior",
+      "hiring",
+      "figma",
+      "wireframing"
+    ],
+    "performance_metrics": [
+      "Code quality",
+      "Bug resolution time",
+      "Feature delivery speed",
+      "Test coverage",
+      "Team collaboration"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Junior - Business Analyst",
+    "job_id": "IND_1715DB21",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Junior developer role for candidates with 1-3 years of experience, capable of independently handling modules, writing scalable code, and contributing to production-level applications.",
+    "required_skills": [
+      "sql",
+      "excel",
+      "requirements gathering",
+      "communication",
+      "agile"
+    ],
+    "preferred_skills": [
+      "powerbi",
+      "tableau",
+      "advanced excel",
+      "agile methodologies",
+      "process modeling"
+    ],
+    "tools_and_technologies": [
+      "Excel",
+      "SQL Developer",
+      "Jira",
+      "Lucidchart",
+      "Salesforce"
+    ],
+    "experience": {
+      "min_years": 1,
+      "max_years": 3,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Analyze complex business needs and technical requirements",
+      "Create detailed business analysis and outlining core problems",
+      "Perform data mapping strategy and technical forecasting",
+      "Act as a liaison between business and technical teams",
+      "Collaborate with cross-functional teams"
+    ],
+    "key_competencies": [
+      "Business acumen",
+      "Requirements gathering",
+      "Risk analysis",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Ownership mindset",
+      "Communication skills",
+      "Time management",
+      "Adaptability",
+      "Team collaboration"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2,
+      "preferred_projects": 4,
+      "project_types": [
+        "Production-level applications",
+        "REST API projects",
+        "Full-stack projects",
+        "Freelance or internship projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "skills_match": 45,
+      "projects": 20,
+      "experience": 15,
+      "education": 5,
+      "certifications": 5,
+      "system_design": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 400000,
+      "max": 1200000,
+      "currency": "INR",
+      "lpa": "4-12 LPA"
+    },
+    "benefits": [
+      "Health insurance",
+      "Paid leaves",
+      "Flexible working hours",
+      "Remote work options",
+      "Learning & development budget"
+    ],
+    "growth_path": [
+      "Mid-level Developer (2-3 years)",
+      "Senior Developer (3-5 years)",
+      "Technical Lead",
+      "Engineering Manager"
+    ],
+    "certifications_helpful": [
+      "AWS Certified Developer - Associate",
+      "Certified Scrum Master",
+      "Oracle Certified Java Programmer",
+      "Microsoft Azure Developer Associate"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "DSA / Coding Round",
+      "Technical Interview (Project + Backend/Frontend)",
+      "System Design Basics Round",
+      "HR Interview"
+    ],
+    "keywords_for_matching": [
+      "business analyst",
+      "junior",
+      "hiring",
+      "sql",
+      "excel"
+    ],
+    "performance_metrics": [
+      "Code quality",
+      "Bug resolution time",
+      "Feature delivery speed",
+      "Test coverage",
+      "Team collaboration"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Junior - Security Engineer",
+    "job_id": "IND_1AC818F4",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Junior developer role for candidates with 1-3 years of experience, capable of independently handling modules, writing scalable code, and contributing to production-level applications.",
+    "required_skills": [
+      "cybersecurity",
+      "penetration testing",
+      "network security",
+      "compliance",
+      "agile"
+    ],
+    "preferred_skills": [
+      "ethical hacking",
+      "cissp",
+      "owasp",
+      "cloud security",
+      "cryptography"
+    ],
+    "tools_and_technologies": [
+      "Kali Linux",
+      "Burp Suite",
+      "Wireshark",
+      "Metasploit",
+      "Nessus"
+    ],
+    "experience": {
+      "min_years": 1,
+      "max_years": 3,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Actively identify vulnerabilities in the software stack",
+      "Perform complex penetration testing",
+      "Implement strict security policies and protocols",
+      "Monitor network telemetry for immediate security breaches",
+      "Collaborate with cross-functional teams"
+    ],
+    "key_competencies": [
+      "Risk assessment",
+      "Threat modeling",
+      "Forensic analysis",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Ownership mindset",
+      "Communication skills",
+      "Time management",
+      "Adaptability",
+      "Team collaboration"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2,
+      "preferred_projects": 4,
+      "project_types": [
+        "Production-level applications",
+        "REST API projects",
+        "Full-stack projects",
+        "Freelance or internship projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "skills_match": 45,
+      "projects": 20,
+      "experience": 15,
+      "education": 5,
+      "certifications": 5,
+      "system_design": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 400000,
+      "max": 1200000,
+      "currency": "INR",
+      "lpa": "4-12 LPA"
+    },
+    "benefits": [
+      "Health insurance",
+      "Paid leaves",
+      "Flexible working hours",
+      "Remote work options",
+      "Learning & development budget"
+    ],
+    "growth_path": [
+      "Mid-level Developer (2-3 years)",
+      "Senior Developer (3-5 years)",
+      "Technical Lead",
+      "Engineering Manager"
+    ],
+    "certifications_helpful": [
+      "AWS Certified Developer - Associate",
+      "Certified Scrum Master",
+      "Oracle Certified Java Programmer",
+      "Microsoft Azure Developer Associate"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "DSA / Coding Round",
+      "Technical Interview (Project + Backend/Frontend)",
+      "System Design Basics Round",
+      "HR Interview"
+    ],
+    "keywords_for_matching": [
+      "security engineer",
+      "junior",
+      "hiring",
+      "cybersecurity",
+      "penetration testing"
+    ],
+    "performance_metrics": [
+      "Code quality",
+      "Bug resolution time",
+      "Feature delivery speed",
+      "Test coverage",
+      "Team collaboration"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  }
+]

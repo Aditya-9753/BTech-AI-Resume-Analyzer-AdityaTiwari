@@ -1,0 +1,1374 @@
+[
+  {
+    "role": "Software Engineering Intern",
+    "job_id": "IND_INTERN_001",
+    "department": "Engineering",
+    "employment_type": "Internship",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Entry-level internship program designed for students to gain hands-on experience in software development, working on real-world projects under guidance of senior engineers.",
+    "required_skills": [
+      "basic programming",
+      "data structures basics",
+      "git basics",
+      "problem solving",
+      "communication",
+      "teamwork",
+      "attention to detail"
+    ],
+    "preferred_skills": [
+      "system architecture",
+      "cloud computing",
+      "graphql",
+      "nosql",
+      "ci/cd understanding"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Docker",
+      "Postman",
+      "Git",
+      "Jira"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 0,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Pursuing Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Write robust, scalable, and secure software applications",
+      "Participate in comprehensive code reviews and architecture planning",
+      "Debug complex production issues and performance bottlenecks",
+      "Collaborate dynamically across multidisciplinary agile teams",
+      "Learn company technologies and workflows",
+      "Participate in team meetings and agile ceremonies"
+    ],
+    "key_competencies": [
+      "Logical reasoning",
+      "Software engineering principles",
+      "Code modularity",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Curiosity",
+      "Positive attitude",
+      "Ownership mindset",
+      "Discipline"
+    ],
+    "project_requirements": {
+      "minimum_projects": 1,
+      "preferred_projects": 2,
+      "project_types": [
+        "Mini web apps",
+        "College projects",
+        "GitHub projects",
+        "Basic API projects"
+      ]
+    },
+    "learning_objectives": [
+      "Understand SDLC (Software Development Life Cycle)",
+      "Gain real-world coding experience",
+      "Learn Git and version control",
+      "Understand API development",
+      "Improve debugging skills",
+      "Work in team environment"
+    ],
+    "duration": {
+      "min_months": 3,
+      "max_months": 6,
+      "extendable": true
+    },
+    "ats_scoring_weights": {
+      "skills_match": 35,
+      "projects": 30,
+      "education": 10,
+      "certifications": 10,
+      "communication": 5,
+      "learning_attitude": 10
+    },
+    "stipend_range": {
+      "min": 0,
+      "max": 30000,
+      "currency": "INR",
+      "monthly_range": "0 - 30K INR/month"
+    },
+    "perks": [
+      "Certificate of completion",
+      "Pre-placement offer (PPO) opportunity",
+      "Flexible working hours",
+      "Work from home option",
+      "Mentorship from senior developers"
+    ],
+    "growth_path": [
+      "Full-time Offer (PPO)",
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Developer"
+    ],
+    "certifications_helpful": [
+      "Google IT Support Professional",
+      "AWS Cloud Practitioner",
+      "Microsoft Azure Fundamentals",
+      "Meta Frontend Developer"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Online Test (Basic Coding)",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "keywords_for_matching": [
+      "internship",
+      "software intern",
+      "developer intern",
+      "student internship",
+      "engineering intern"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Internship - Frontend Developer",
+    "job_id": "IND_32BB45DE",
+    "department": "Engineering",
+    "employment_type": "Internship",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Entry-level internship program designed for students to gain hands-on experience in software development, working on real-world projects under guidance of senior engineers.",
+    "required_skills": [
+      "javascript",
+      "react",
+      "html",
+      "css",
+      "vue",
+      "frontend architecture",
+      "problem solving",
+      "communication",
+      "teamwork"
+    ],
+    "preferred_skills": [
+      "typescript",
+      "next.js",
+      "tailwind css",
+      "webpack",
+      "jest",
+      "web performance"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Figma",
+      "Chrome DevTools",
+      "npm",
+      "Postman",
+      "Lighthouse"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 0,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Pursuing Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Develop user-facing responsive features",
+      "Build reusable frontend components",
+      "Ensure technical feasibility of UI/UX designs",
+      "Optimize client-side application for maximum speed",
+      "Learn company technologies and workflows",
+      "Participate in team meetings and agile ceremonies"
+    ],
+    "key_competencies": [
+      "Pixel-perfect attention to detail",
+      "User-centric mindset",
+      "Cross-browser compatibility",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Curiosity",
+      "Positive attitude",
+      "Ownership mindset",
+      "Discipline"
+    ],
+    "project_requirements": {
+      "minimum_projects": 1,
+      "preferred_projects": 2,
+      "project_types": [
+        "Mini web apps",
+        "College projects",
+        "GitHub projects",
+        "Basic API projects"
+      ]
+    },
+    "learning_objectives": [
+      "Understand SDLC (Software Development Life Cycle)",
+      "Gain real-world coding experience",
+      "Learn Git and version control",
+      "Understand API development",
+      "Improve debugging skills",
+      "Work in team environment"
+    ],
+    "duration": {
+      "min_months": 3,
+      "max_months": 6,
+      "extendable": true
+    },
+    "ats_scoring_weights": {
+      "skills_match": 35,
+      "projects": 30,
+      "education": 10,
+      "certifications": 10,
+      "communication": 5,
+      "learning_attitude": 10
+    },
+    "stipend_range": {
+      "min": 0,
+      "max": 30000,
+      "currency": "INR",
+      "monthly_range": "0 - 30K INR/month"
+    },
+    "perks": [
+      "Certificate of completion",
+      "Pre-placement offer (PPO) opportunity",
+      "Flexible working hours",
+      "Work from home option",
+      "Mentorship from senior developers"
+    ],
+    "growth_path": [
+      "Full-time Offer (PPO)",
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Developer"
+    ],
+    "certifications_helpful": [
+      "Google IT Support Professional",
+      "AWS Cloud Practitioner",
+      "Microsoft Azure Fundamentals",
+      "Meta Frontend Developer"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Online Test (Basic Coding)",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "keywords_for_matching": [
+      "frontend developer",
+      "internship",
+      "hiring",
+      "javascript",
+      "react"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Internship - Backend Engineer",
+    "job_id": "IND_51262740",
+    "department": "Engineering",
+    "employment_type": "Internship",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Entry-level internship program designed for students to gain hands-on experience in software development, working on real-world projects under guidance of senior engineers.",
+    "required_skills": [
+      "python",
+      "java",
+      "node.js",
+      "sql",
+      "apis",
+      "system design",
+      "problem solving",
+      "communication",
+      "teamwork"
+    ],
+    "preferred_skills": [
+      "golang",
+      "rust",
+      "grpc",
+      "graphql",
+      "redis",
+      "kafka",
+      "elasticsearch"
+    ],
+    "tools_and_technologies": [
+      "IntelliJ/PyCharm",
+      "Docker",
+      "Postman",
+      "AWS/Azure Config",
+      "Datadog",
+      "Swagger"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 0,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Pursuing Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Design and build scalable RESTful APIs",
+      "Optimize complex database queries",
+      "Implement robust security and data protection",
+      "Integrate data storage and caching solutions",
+      "Learn company technologies and workflows",
+      "Participate in team meetings and agile ceremonies"
+    ],
+    "key_competencies": [
+      "System design",
+      "Performance optimization",
+      "Scalability planning",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Curiosity",
+      "Positive attitude",
+      "Ownership mindset",
+      "Discipline"
+    ],
+    "project_requirements": {
+      "minimum_projects": 1,
+      "preferred_projects": 2,
+      "project_types": [
+        "Mini web apps",
+        "College projects",
+        "GitHub projects",
+        "Basic API projects"
+      ]
+    },
+    "learning_objectives": [
+      "Understand SDLC (Software Development Life Cycle)",
+      "Gain real-world coding experience",
+      "Learn Git and version control",
+      "Understand API development",
+      "Improve debugging skills",
+      "Work in team environment"
+    ],
+    "duration": {
+      "min_months": 3,
+      "max_months": 6,
+      "extendable": true
+    },
+    "ats_scoring_weights": {
+      "skills_match": 35,
+      "projects": 30,
+      "education": 10,
+      "certifications": 10,
+      "communication": 5,
+      "learning_attitude": 10
+    },
+    "stipend_range": {
+      "min": 0,
+      "max": 30000,
+      "currency": "INR",
+      "monthly_range": "0 - 30K INR/month"
+    },
+    "perks": [
+      "Certificate of completion",
+      "Pre-placement offer (PPO) opportunity",
+      "Flexible working hours",
+      "Work from home option",
+      "Mentorship from senior developers"
+    ],
+    "growth_path": [
+      "Full-time Offer (PPO)",
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Developer"
+    ],
+    "certifications_helpful": [
+      "Google IT Support Professional",
+      "AWS Cloud Practitioner",
+      "Microsoft Azure Fundamentals",
+      "Meta Frontend Developer"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Online Test (Basic Coding)",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "keywords_for_matching": [
+      "backend engineer",
+      "internship",
+      "hiring",
+      "python",
+      "java"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Internship - Data Scientist",
+    "job_id": "IND_63F9E583",
+    "department": "Engineering",
+    "employment_type": "Internship",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Entry-level internship program designed for students to gain hands-on experience in software development, working on real-world projects under guidance of senior engineers.",
+    "required_skills": [
+      "python",
+      "machine learning",
+      "sql",
+      "pandas",
+      "data analysis",
+      "problem solving",
+      "communication",
+      "teamwork"
+    ],
+    "preferred_skills": [
+      "tensorflow",
+      "pytorch",
+      "hadoop",
+      "spark",
+      "nlp",
+      "computer vision"
+    ],
+    "tools_and_technologies": [
+      "Jupyter",
+      "Tableau",
+      "AWS SageMaker",
+      "Git",
+      "PowerBI"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 0,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Pursuing Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Build and deploy predictive machine learning models",
+      "Analyze large amounts of data to discover trends",
+      "Present information using data visualization techniques",
+      "Propose solutions and strategies to business challenges",
+      "Learn company technologies and workflows",
+      "Participate in team meetings and agile ceremonies"
+    ],
+    "key_competencies": [
+      "Analytical thinking",
+      "Mathematical aptitude",
+      "Statistical modeling",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Curiosity",
+      "Positive attitude",
+      "Ownership mindset",
+      "Discipline"
+    ],
+    "project_requirements": {
+      "minimum_projects": 1,
+      "preferred_projects": 2,
+      "project_types": [
+        "Mini web apps",
+        "College projects",
+        "GitHub projects",
+        "Basic API projects"
+      ]
+    },
+    "learning_objectives": [
+      "Understand SDLC (Software Development Life Cycle)",
+      "Gain real-world coding experience",
+      "Learn Git and version control",
+      "Understand API development",
+      "Improve debugging skills",
+      "Work in team environment"
+    ],
+    "duration": {
+      "min_months": 3,
+      "max_months": 6,
+      "extendable": true
+    },
+    "ats_scoring_weights": {
+      "skills_match": 35,
+      "projects": 30,
+      "education": 10,
+      "certifications": 10,
+      "communication": 5,
+      "learning_attitude": 10
+    },
+    "stipend_range": {
+      "min": 0,
+      "max": 30000,
+      "currency": "INR",
+      "monthly_range": "0 - 30K INR/month"
+    },
+    "perks": [
+      "Certificate of completion",
+      "Pre-placement offer (PPO) opportunity",
+      "Flexible working hours",
+      "Work from home option",
+      "Mentorship from senior developers"
+    ],
+    "growth_path": [
+      "Full-time Offer (PPO)",
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Developer"
+    ],
+    "certifications_helpful": [
+      "Google IT Support Professional",
+      "AWS Cloud Practitioner",
+      "Microsoft Azure Fundamentals",
+      "Meta Frontend Developer"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Online Test (Basic Coding)",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "keywords_for_matching": [
+      "data scientist",
+      "internship",
+      "hiring",
+      "python",
+      "machine learning"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Internship - QA Automation Engineer",
+    "job_id": "IND_925BB510",
+    "department": "Engineering",
+    "employment_type": "Internship",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Entry-level internship program designed for students to gain hands-on experience in software development, working on real-world projects under guidance of senior engineers.",
+    "required_skills": [
+      "selenium",
+      "cypress",
+      "automation",
+      "testing",
+      "quality assurance",
+      "problem solving",
+      "communication",
+      "teamwork"
+    ],
+    "preferred_skills": [
+      "appium",
+      "jmeter",
+      "jenkins",
+      "python scripting",
+      "api testing"
+    ],
+    "tools_and_technologies": [
+      "Selenium",
+      "Jira",
+      "Postman",
+      "Cypress",
+      "TestRail"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 0,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Pursuing Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Design test automation frameworks",
+      "Write and execute automated UI & API test scripts",
+      "Identify, record and rigorously document bugs",
+      "Perform end-to-end regression testing",
+      "Learn company technologies and workflows",
+      "Participate in team meetings and agile ceremonies"
+    ],
+    "key_competencies": [
+      "Attention to detail",
+      "Quality-first mindset",
+      "Boundary testing",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Curiosity",
+      "Positive attitude",
+      "Ownership mindset",
+      "Discipline"
+    ],
+    "project_requirements": {
+      "minimum_projects": 1,
+      "preferred_projects": 2,
+      "project_types": [
+        "Mini web apps",
+        "College projects",
+        "GitHub projects",
+        "Basic API projects"
+      ]
+    },
+    "learning_objectives": [
+      "Understand SDLC (Software Development Life Cycle)",
+      "Gain real-world coding experience",
+      "Learn Git and version control",
+      "Understand API development",
+      "Improve debugging skills",
+      "Work in team environment"
+    ],
+    "duration": {
+      "min_months": 3,
+      "max_months": 6,
+      "extendable": true
+    },
+    "ats_scoring_weights": {
+      "skills_match": 35,
+      "projects": 30,
+      "education": 10,
+      "certifications": 10,
+      "communication": 5,
+      "learning_attitude": 10
+    },
+    "stipend_range": {
+      "min": 0,
+      "max": 30000,
+      "currency": "INR",
+      "monthly_range": "0 - 30K INR/month"
+    },
+    "perks": [
+      "Certificate of completion",
+      "Pre-placement offer (PPO) opportunity",
+      "Flexible working hours",
+      "Work from home option",
+      "Mentorship from senior developers"
+    ],
+    "growth_path": [
+      "Full-time Offer (PPO)",
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Developer"
+    ],
+    "certifications_helpful": [
+      "Google IT Support Professional",
+      "AWS Cloud Practitioner",
+      "Microsoft Azure Fundamentals",
+      "Meta Frontend Developer"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Online Test (Basic Coding)",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "keywords_for_matching": [
+      "qa automation engineer",
+      "internship",
+      "hiring",
+      "selenium",
+      "cypress"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Internship - DevOps Engineer",
+    "job_id": "IND_D5F33052",
+    "department": "Engineering",
+    "employment_type": "Internship",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Entry-level internship program designed for students to gain hands-on experience in software development, working on real-world projects under guidance of senior engineers.",
+    "required_skills": [
+      "aws",
+      "docker",
+      "kubernetes",
+      "ci/cd",
+      "linux",
+      "problem solving",
+      "communication",
+      "teamwork"
+    ],
+    "preferred_skills": [
+      "terraform",
+      "ansible",
+      "prometheus",
+      "grafana",
+      "bash scripting"
+    ],
+    "tools_and_technologies": [
+      "Jenkins",
+      "Kubernetes",
+      "AWS/GCP/Azure",
+      "Docker",
+      "GitLab CI"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 0,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Pursuing Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Manage CI/CD deployment pipelines",
+      "Monitor core infrastructure health",
+      "Automate complex provisioning processes",
+      "Ensure strict system security and maximum uptime",
+      "Learn company technologies and workflows",
+      "Participate in team meetings and agile ceremonies"
+    ],
+    "key_competencies": [
+      "Process automation",
+      "Infrastructure management",
+      "Reliability engineering",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Curiosity",
+      "Positive attitude",
+      "Ownership mindset",
+      "Discipline"
+    ],
+    "project_requirements": {
+      "minimum_projects": 1,
+      "preferred_projects": 2,
+      "project_types": [
+        "Mini web apps",
+        "College projects",
+        "GitHub projects",
+        "Basic API projects"
+      ]
+    },
+    "learning_objectives": [
+      "Understand SDLC (Software Development Life Cycle)",
+      "Gain real-world coding experience",
+      "Learn Git and version control",
+      "Understand API development",
+      "Improve debugging skills",
+      "Work in team environment"
+    ],
+    "duration": {
+      "min_months": 3,
+      "max_months": 6,
+      "extendable": true
+    },
+    "ats_scoring_weights": {
+      "skills_match": 35,
+      "projects": 30,
+      "education": 10,
+      "certifications": 10,
+      "communication": 5,
+      "learning_attitude": 10
+    },
+    "stipend_range": {
+      "min": 0,
+      "max": 30000,
+      "currency": "INR",
+      "monthly_range": "0 - 30K INR/month"
+    },
+    "perks": [
+      "Certificate of completion",
+      "Pre-placement offer (PPO) opportunity",
+      "Flexible working hours",
+      "Work from home option",
+      "Mentorship from senior developers"
+    ],
+    "growth_path": [
+      "Full-time Offer (PPO)",
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Developer"
+    ],
+    "certifications_helpful": [
+      "Google IT Support Professional",
+      "AWS Cloud Practitioner",
+      "Microsoft Azure Fundamentals",
+      "Meta Frontend Developer"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Online Test (Basic Coding)",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "keywords_for_matching": [
+      "devops engineer",
+      "internship",
+      "hiring",
+      "aws",
+      "docker"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Internship - Product Manager",
+    "job_id": "IND_03F14078",
+    "department": "Engineering",
+    "employment_type": "Internship",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Entry-level internship program designed for students to gain hands-on experience in software development, working on real-world projects under guidance of senior engineers.",
+    "required_skills": [
+      "agile",
+      "scrum",
+      "product strategy",
+      "jira",
+      "communication",
+      "problem solving",
+      "communication",
+      "teamwork"
+    ],
+    "preferred_skills": [
+      "data analytics",
+      "b2b product scaling",
+      "growth hacking",
+      "ux principles"
+    ],
+    "tools_and_technologies": [
+      "Jira",
+      "Confluence",
+      "Mixpanel",
+      "Figma",
+      "Notion"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 0,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Pursuing Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Define product strategy and roadmap timelines",
+      "Gather and prioritize strict product requirements",
+      "Work closely with engineering, marketing and support",
+      "Ensure product delivery aligns with core business goals",
+      "Learn company technologies and workflows",
+      "Participate in team meetings and agile ceremonies"
+    ],
+    "key_competencies": [
+      "Strategic thinking",
+      "Cross-functional leadership",
+      "Stakeholder management",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Curiosity",
+      "Positive attitude",
+      "Ownership mindset",
+      "Discipline"
+    ],
+    "project_requirements": {
+      "minimum_projects": 1,
+      "preferred_projects": 2,
+      "project_types": [
+        "Mini web apps",
+        "College projects",
+        "GitHub projects",
+        "Basic API projects"
+      ]
+    },
+    "learning_objectives": [
+      "Understand SDLC (Software Development Life Cycle)",
+      "Gain real-world coding experience",
+      "Learn Git and version control",
+      "Understand API development",
+      "Improve debugging skills",
+      "Work in team environment"
+    ],
+    "duration": {
+      "min_months": 3,
+      "max_months": 6,
+      "extendable": true
+    },
+    "ats_scoring_weights": {
+      "skills_match": 35,
+      "projects": 30,
+      "education": 10,
+      "certifications": 10,
+      "communication": 5,
+      "learning_attitude": 10
+    },
+    "stipend_range": {
+      "min": 0,
+      "max": 30000,
+      "currency": "INR",
+      "monthly_range": "0 - 30K INR/month"
+    },
+    "perks": [
+      "Certificate of completion",
+      "Pre-placement offer (PPO) opportunity",
+      "Flexible working hours",
+      "Work from home option",
+      "Mentorship from senior developers"
+    ],
+    "growth_path": [
+      "Full-time Offer (PPO)",
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Developer"
+    ],
+    "certifications_helpful": [
+      "Google IT Support Professional",
+      "AWS Cloud Practitioner",
+      "Microsoft Azure Fundamentals",
+      "Meta Frontend Developer"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Online Test (Basic Coding)",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "keywords_for_matching": [
+      "product manager",
+      "internship",
+      "hiring",
+      "agile",
+      "scrum"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Internship - UI/UX Designer",
+    "job_id": "IND_22F292AD",
+    "department": "Engineering",
+    "employment_type": "Internship",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Entry-level internship program designed for students to gain hands-on experience in software development, working on real-world projects under guidance of senior engineers.",
+    "required_skills": [
+      "figma",
+      "wireframing",
+      "prototyping",
+      "user research",
+      "problem solving",
+      "communication",
+      "teamwork"
+    ],
+    "preferred_skills": [
+      "interaction design",
+      "adobe creative suite",
+      "user testing",
+      "information architecture"
+    ],
+    "tools_and_technologies": [
+      "Figma",
+      "Sketch",
+      "InVision",
+      "Miro",
+      "Zeplin"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 0,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Pursuing Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Create intuitive, user-centered application designs",
+      "Design rich wireframes and interactive prototypes",
+      "Conduct iterative user research and usability testing",
+      "Collaborate with frontend developers to ensure design fidelity",
+      "Learn company technologies and workflows",
+      "Participate in team meetings and agile ceremonies"
+    ],
+    "key_competencies": [
+      "Empathy for users",
+      "Visual design instinct",
+      "Spatial awareness",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Curiosity",
+      "Positive attitude",
+      "Ownership mindset",
+      "Discipline"
+    ],
+    "project_requirements": {
+      "minimum_projects": 1,
+      "preferred_projects": 2,
+      "project_types": [
+        "Mini web apps",
+        "College projects",
+        "GitHub projects",
+        "Basic API projects"
+      ]
+    },
+    "learning_objectives": [
+      "Understand SDLC (Software Development Life Cycle)",
+      "Gain real-world coding experience",
+      "Learn Git and version control",
+      "Understand API development",
+      "Improve debugging skills",
+      "Work in team environment"
+    ],
+    "duration": {
+      "min_months": 3,
+      "max_months": 6,
+      "extendable": true
+    },
+    "ats_scoring_weights": {
+      "skills_match": 35,
+      "projects": 30,
+      "education": 10,
+      "certifications": 10,
+      "communication": 5,
+      "learning_attitude": 10
+    },
+    "stipend_range": {
+      "min": 0,
+      "max": 30000,
+      "currency": "INR",
+      "monthly_range": "0 - 30K INR/month"
+    },
+    "perks": [
+      "Certificate of completion",
+      "Pre-placement offer (PPO) opportunity",
+      "Flexible working hours",
+      "Work from home option",
+      "Mentorship from senior developers"
+    ],
+    "growth_path": [
+      "Full-time Offer (PPO)",
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Developer"
+    ],
+    "certifications_helpful": [
+      "Google IT Support Professional",
+      "AWS Cloud Practitioner",
+      "Microsoft Azure Fundamentals",
+      "Meta Frontend Developer"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Online Test (Basic Coding)",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "keywords_for_matching": [
+      "ui/ux designer",
+      "internship",
+      "hiring",
+      "figma",
+      "wireframing"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Internship - Business Analyst",
+    "job_id": "IND_BB3D3B87",
+    "department": "Engineering",
+    "employment_type": "Internship",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Entry-level internship program designed for students to gain hands-on experience in software development, working on real-world projects under guidance of senior engineers.",
+    "required_skills": [
+      "sql",
+      "excel",
+      "requirements gathering",
+      "communication",
+      "problem solving",
+      "communication",
+      "teamwork"
+    ],
+    "preferred_skills": [
+      "powerbi",
+      "tableau",
+      "advanced excel",
+      "agile methodologies",
+      "process modeling"
+    ],
+    "tools_and_technologies": [
+      "Excel",
+      "SQL Developer",
+      "Jira",
+      "Lucidchart",
+      "Salesforce"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 0,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Pursuing Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Analyze complex business needs and technical requirements",
+      "Create detailed business analysis and outlining core problems",
+      "Perform data mapping strategy and technical forecasting",
+      "Act as a liaison between business and technical teams",
+      "Learn company technologies and workflows",
+      "Participate in team meetings and agile ceremonies"
+    ],
+    "key_competencies": [
+      "Business acumen",
+      "Requirements gathering",
+      "Risk analysis",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Curiosity",
+      "Positive attitude",
+      "Ownership mindset",
+      "Discipline"
+    ],
+    "project_requirements": {
+      "minimum_projects": 1,
+      "preferred_projects": 2,
+      "project_types": [
+        "Mini web apps",
+        "College projects",
+        "GitHub projects",
+        "Basic API projects"
+      ]
+    },
+    "learning_objectives": [
+      "Understand SDLC (Software Development Life Cycle)",
+      "Gain real-world coding experience",
+      "Learn Git and version control",
+      "Understand API development",
+      "Improve debugging skills",
+      "Work in team environment"
+    ],
+    "duration": {
+      "min_months": 3,
+      "max_months": 6,
+      "extendable": true
+    },
+    "ats_scoring_weights": {
+      "skills_match": 35,
+      "projects": 30,
+      "education": 10,
+      "certifications": 10,
+      "communication": 5,
+      "learning_attitude": 10
+    },
+    "stipend_range": {
+      "min": 0,
+      "max": 30000,
+      "currency": "INR",
+      "monthly_range": "0 - 30K INR/month"
+    },
+    "perks": [
+      "Certificate of completion",
+      "Pre-placement offer (PPO) opportunity",
+      "Flexible working hours",
+      "Work from home option",
+      "Mentorship from senior developers"
+    ],
+    "growth_path": [
+      "Full-time Offer (PPO)",
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Developer"
+    ],
+    "certifications_helpful": [
+      "Google IT Support Professional",
+      "AWS Cloud Practitioner",
+      "Microsoft Azure Fundamentals",
+      "Meta Frontend Developer"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Online Test (Basic Coding)",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "keywords_for_matching": [
+      "business analyst",
+      "internship",
+      "hiring",
+      "sql",
+      "excel"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Internship - Security Engineer",
+    "job_id": "IND_9688CF21",
+    "department": "Engineering",
+    "employment_type": "Internship",
+    "location": "India (Remote/Hybrid/On-site)",
+    "description": "Entry-level internship program designed for students to gain hands-on experience in software development, working on real-world projects under guidance of senior engineers.",
+    "required_skills": [
+      "cybersecurity",
+      "penetration testing",
+      "network security",
+      "compliance",
+      "problem solving",
+      "communication",
+      "teamwork"
+    ],
+    "preferred_skills": [
+      "ethical hacking",
+      "cissp",
+      "owasp",
+      "cloud security",
+      "cryptography"
+    ],
+    "tools_and_technologies": [
+      "Kali Linux",
+      "Burp Suite",
+      "Wireshark",
+      "Metasploit",
+      "Nessus"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 0,
+      "internship_required": false
+    },
+    "education": {
+      "minimum": "Pursuing Bachelor's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ]
+    },
+    "responsibilities": [
+      "Actively identify vulnerabilities in the software stack",
+      "Perform complex penetration testing",
+      "Implement strict security policies and protocols",
+      "Monitor network telemetry for immediate security breaches",
+      "Learn company technologies and workflows",
+      "Participate in team meetings and agile ceremonies"
+    ],
+    "key_competencies": [
+      "Risk assessment",
+      "Threat modeling",
+      "Forensic analysis",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Curiosity",
+      "Positive attitude",
+      "Ownership mindset",
+      "Discipline"
+    ],
+    "project_requirements": {
+      "minimum_projects": 1,
+      "preferred_projects": 2,
+      "project_types": [
+        "Mini web apps",
+        "College projects",
+        "GitHub projects",
+        "Basic API projects"
+      ]
+    },
+    "learning_objectives": [
+      "Understand SDLC (Software Development Life Cycle)",
+      "Gain real-world coding experience",
+      "Learn Git and version control",
+      "Understand API development",
+      "Improve debugging skills",
+      "Work in team environment"
+    ],
+    "duration": {
+      "min_months": 3,
+      "max_months": 6,
+      "extendable": true
+    },
+    "ats_scoring_weights": {
+      "skills_match": 35,
+      "projects": 30,
+      "education": 10,
+      "certifications": 10,
+      "communication": 5,
+      "learning_attitude": 10
+    },
+    "stipend_range": {
+      "min": 0,
+      "max": 30000,
+      "currency": "INR",
+      "monthly_range": "0 - 30K INR/month"
+    },
+    "perks": [
+      "Certificate of completion",
+      "Pre-placement offer (PPO) opportunity",
+      "Flexible working hours",
+      "Work from home option",
+      "Mentorship from senior developers"
+    ],
+    "growth_path": [
+      "Full-time Offer (PPO)",
+      "Junior Developer",
+      "Software Engineer",
+      "Senior Developer"
+    ],
+    "certifications_helpful": [
+      "Google IT Support Professional",
+      "AWS Cloud Practitioner",
+      "Microsoft Azure Fundamentals",
+      "Meta Frontend Developer"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Online Test (Basic Coding)",
+      "Technical Interview",
+      "HR Discussion"
+    ],
+    "keywords_for_matching": [
+      "security engineer",
+      "internship",
+      "hiring",
+      "cybersecurity",
+      "penetration testing"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  }
+]

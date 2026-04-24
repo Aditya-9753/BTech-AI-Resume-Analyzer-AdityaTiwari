@@ -1,0 +1,1377 @@
+[
+  {
+    "role": "Technical Team Lead",
+    "job_id": "IND_TEAM_LEAD_001",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Team Lead role responsible for managing development teams, ensuring timely project delivery, mentoring engineers, and contributing to system architecture and technical decisions.",
+    "required_skills": [
+      "leadership",
+      "project management",
+      "agile",
+      "scrum",
+      "communication",
+      "mentoring",
+      "technical architecture",
+      "stakeholder management",
+      "resource planning",
+      "risk management",
+      "performance management",
+      "conflict resolution",
+      "decision making",
+      "python",
+      "javascript",
+      "system design",
+      "ci/cd",
+      "testing"
+    ],
+    "preferred_skills": [
+      "system architecture",
+      "cloud computing",
+      "graphql",
+      "nosql",
+      "ci/cd understanding"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Docker",
+      "Postman",
+      "Git",
+      "Jira"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience_years": 2
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (MBA / M.Tech)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Management"
+      ]
+    },
+    "responsibilities": [
+      "Write robust, scalable, and secure software applications",
+      "Participate in comprehensive code reviews and architecture planning",
+      "Debug complex production issues and performance bottlenecks",
+      "Collaborate dynamically across multidisciplinary agile teams",
+      "Lead and manage development teams",
+      "Mentor team members and support career growth"
+    ],
+    "key_competencies": [
+      "Logical reasoning",
+      "Software engineering principles",
+      "Code modularity",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Negotiation",
+      "Adaptability",
+      "Team motivation"
+    ],
+    "project_requirements": {
+      "minimum_projects": 4,
+      "preferred_projects": 8,
+      "project_types": [
+        "Team-led projects",
+        "Cross-functional initiatives",
+        "Production systems",
+        "Client-facing applications"
+      ]
+    },
+    "ats_scoring_weights": {
+      "leadership": 25,
+      "project_management": 20,
+      "technical_skills": 20,
+      "experience": 15,
+      "system_design": 10,
+      "communication": 5,
+      "certifications": 5
+    },
+    "salary_range": {
+      "min": 1800000,
+      "max": 3500000,
+      "currency": "INR",
+      "lpa": "18-35 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Team incentives",
+      "Flexible work hours",
+      "Leadership training programs",
+      "Work from home options"
+    ],
+    "growth_path": [
+      "Senior Team Lead",
+      "Engineering Manager",
+      "Program Manager",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "Certified Scrum Master (CSM)",
+      "Project Management Professional (PMP)",
+      "Certified Scrum Product Owner (CSPO)",
+      "SAFe Program Consultant (SPC)"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Technical Round (System Design + Coding)",
+      "Leadership & Management Round",
+      "Project Management Scenario Round",
+      "HR / Culture Fit Round"
+    ],
+    "performance_metrics": [
+      "Team productivity",
+      "Project delivery timelines",
+      "Code quality",
+      "Team retention",
+      "Stakeholder satisfaction",
+      "Bug and issue resolution rate"
+    ],
+    "keywords_for_matching": [
+      "team lead",
+      "technical lead",
+      "engineering lead",
+      "tech lead",
+      "lead developer",
+      "project lead"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Team Lead - Frontend Developer",
+    "job_id": "IND_12283495",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Team Lead role responsible for managing development teams, ensuring timely project delivery, mentoring engineers, and contributing to system architecture and technical decisions.",
+    "required_skills": [
+      "javascript",
+      "react",
+      "html",
+      "css",
+      "vue",
+      "frontend architecture",
+      "agile",
+      "communication"
+    ],
+    "preferred_skills": [
+      "typescript",
+      "next.js",
+      "tailwind css",
+      "webpack",
+      "jest",
+      "web performance"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Figma",
+      "Chrome DevTools",
+      "npm",
+      "Postman",
+      "Lighthouse"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience_years": 2
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (MBA / M.Tech)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Management"
+      ]
+    },
+    "responsibilities": [
+      "Develop user-facing responsive features",
+      "Build reusable frontend components",
+      "Ensure technical feasibility of UI/UX designs",
+      "Optimize client-side application for maximum speed",
+      "Lead and manage development teams",
+      "Mentor team members and support career growth"
+    ],
+    "key_competencies": [
+      "Pixel-perfect attention to detail",
+      "User-centric mindset",
+      "Cross-browser compatibility",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Negotiation",
+      "Adaptability",
+      "Team motivation"
+    ],
+    "project_requirements": {
+      "minimum_projects": 4,
+      "preferred_projects": 8,
+      "project_types": [
+        "Team-led projects",
+        "Cross-functional initiatives",
+        "Production systems",
+        "Client-facing applications"
+      ]
+    },
+    "ats_scoring_weights": {
+      "leadership": 25,
+      "project_management": 20,
+      "technical_skills": 20,
+      "experience": 15,
+      "system_design": 10,
+      "communication": 5,
+      "certifications": 5
+    },
+    "salary_range": {
+      "min": 1800000,
+      "max": 3500000,
+      "currency": "INR",
+      "lpa": "18-35 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Team incentives",
+      "Flexible work hours",
+      "Leadership training programs",
+      "Work from home options"
+    ],
+    "growth_path": [
+      "Senior Team Lead",
+      "Engineering Manager",
+      "Program Manager",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "Certified Scrum Master (CSM)",
+      "Project Management Professional (PMP)",
+      "Certified Scrum Product Owner (CSPO)",
+      "SAFe Program Consultant (SPC)"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Technical Round (System Design + Coding)",
+      "Leadership & Management Round",
+      "Project Management Scenario Round",
+      "HR / Culture Fit Round"
+    ],
+    "performance_metrics": [
+      "Team productivity",
+      "Project delivery timelines",
+      "Code quality",
+      "Team retention",
+      "Stakeholder satisfaction",
+      "Bug and issue resolution rate"
+    ],
+    "keywords_for_matching": [
+      "frontend developer",
+      "team lead",
+      "hiring",
+      "javascript",
+      "react"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Team Lead - Backend Engineer",
+    "job_id": "IND_81AE4114",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Team Lead role responsible for managing development teams, ensuring timely project delivery, mentoring engineers, and contributing to system architecture and technical decisions.",
+    "required_skills": [
+      "python",
+      "java",
+      "node.js",
+      "sql",
+      "apis",
+      "system design",
+      "agile",
+      "communication"
+    ],
+    "preferred_skills": [
+      "golang",
+      "rust",
+      "grpc",
+      "graphql",
+      "redis",
+      "kafka",
+      "elasticsearch"
+    ],
+    "tools_and_technologies": [
+      "IntelliJ/PyCharm",
+      "Docker",
+      "Postman",
+      "AWS/Azure Config",
+      "Datadog",
+      "Swagger"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience_years": 2
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (MBA / M.Tech)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Management"
+      ]
+    },
+    "responsibilities": [
+      "Design and build scalable RESTful APIs",
+      "Optimize complex database queries",
+      "Implement robust security and data protection",
+      "Integrate data storage and caching solutions",
+      "Lead and manage development teams",
+      "Mentor team members and support career growth"
+    ],
+    "key_competencies": [
+      "System design",
+      "Performance optimization",
+      "Scalability planning",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Negotiation",
+      "Adaptability",
+      "Team motivation"
+    ],
+    "project_requirements": {
+      "minimum_projects": 4,
+      "preferred_projects": 8,
+      "project_types": [
+        "Team-led projects",
+        "Cross-functional initiatives",
+        "Production systems",
+        "Client-facing applications"
+      ]
+    },
+    "ats_scoring_weights": {
+      "leadership": 25,
+      "project_management": 20,
+      "technical_skills": 20,
+      "experience": 15,
+      "system_design": 10,
+      "communication": 5,
+      "certifications": 5
+    },
+    "salary_range": {
+      "min": 1800000,
+      "max": 3500000,
+      "currency": "INR",
+      "lpa": "18-35 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Team incentives",
+      "Flexible work hours",
+      "Leadership training programs",
+      "Work from home options"
+    ],
+    "growth_path": [
+      "Senior Team Lead",
+      "Engineering Manager",
+      "Program Manager",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "Certified Scrum Master (CSM)",
+      "Project Management Professional (PMP)",
+      "Certified Scrum Product Owner (CSPO)",
+      "SAFe Program Consultant (SPC)"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Technical Round (System Design + Coding)",
+      "Leadership & Management Round",
+      "Project Management Scenario Round",
+      "HR / Culture Fit Round"
+    ],
+    "performance_metrics": [
+      "Team productivity",
+      "Project delivery timelines",
+      "Code quality",
+      "Team retention",
+      "Stakeholder satisfaction",
+      "Bug and issue resolution rate"
+    ],
+    "keywords_for_matching": [
+      "backend engineer",
+      "team lead",
+      "hiring",
+      "python",
+      "java"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Team Lead - Data Scientist",
+    "job_id": "IND_27163EDF",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Team Lead role responsible for managing development teams, ensuring timely project delivery, mentoring engineers, and contributing to system architecture and technical decisions.",
+    "required_skills": [
+      "python",
+      "machine learning",
+      "sql",
+      "pandas",
+      "data analysis",
+      "agile",
+      "communication"
+    ],
+    "preferred_skills": [
+      "tensorflow",
+      "pytorch",
+      "hadoop",
+      "spark",
+      "nlp",
+      "computer vision"
+    ],
+    "tools_and_technologies": [
+      "Jupyter",
+      "Tableau",
+      "AWS SageMaker",
+      "Git",
+      "PowerBI"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience_years": 2
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (MBA / M.Tech)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Management"
+      ]
+    },
+    "responsibilities": [
+      "Build and deploy predictive machine learning models",
+      "Analyze large amounts of data to discover trends",
+      "Present information using data visualization techniques",
+      "Propose solutions and strategies to business challenges",
+      "Lead and manage development teams",
+      "Mentor team members and support career growth"
+    ],
+    "key_competencies": [
+      "Analytical thinking",
+      "Mathematical aptitude",
+      "Statistical modeling",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Negotiation",
+      "Adaptability",
+      "Team motivation"
+    ],
+    "project_requirements": {
+      "minimum_projects": 4,
+      "preferred_projects": 8,
+      "project_types": [
+        "Team-led projects",
+        "Cross-functional initiatives",
+        "Production systems",
+        "Client-facing applications"
+      ]
+    },
+    "ats_scoring_weights": {
+      "leadership": 25,
+      "project_management": 20,
+      "technical_skills": 20,
+      "experience": 15,
+      "system_design": 10,
+      "communication": 5,
+      "certifications": 5
+    },
+    "salary_range": {
+      "min": 1800000,
+      "max": 3500000,
+      "currency": "INR",
+      "lpa": "18-35 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Team incentives",
+      "Flexible work hours",
+      "Leadership training programs",
+      "Work from home options"
+    ],
+    "growth_path": [
+      "Senior Team Lead",
+      "Engineering Manager",
+      "Program Manager",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "Certified Scrum Master (CSM)",
+      "Project Management Professional (PMP)",
+      "Certified Scrum Product Owner (CSPO)",
+      "SAFe Program Consultant (SPC)"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Technical Round (System Design + Coding)",
+      "Leadership & Management Round",
+      "Project Management Scenario Round",
+      "HR / Culture Fit Round"
+    ],
+    "performance_metrics": [
+      "Team productivity",
+      "Project delivery timelines",
+      "Code quality",
+      "Team retention",
+      "Stakeholder satisfaction",
+      "Bug and issue resolution rate"
+    ],
+    "keywords_for_matching": [
+      "data scientist",
+      "team lead",
+      "hiring",
+      "python",
+      "machine learning"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Team Lead - QA Automation Engineer",
+    "job_id": "IND_6BFBEC3C",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Team Lead role responsible for managing development teams, ensuring timely project delivery, mentoring engineers, and contributing to system architecture and technical decisions.",
+    "required_skills": [
+      "selenium",
+      "cypress",
+      "automation",
+      "testing",
+      "quality assurance",
+      "agile",
+      "communication"
+    ],
+    "preferred_skills": [
+      "appium",
+      "jmeter",
+      "jenkins",
+      "python scripting",
+      "api testing"
+    ],
+    "tools_and_technologies": [
+      "Selenium",
+      "Jira",
+      "Postman",
+      "Cypress",
+      "TestRail"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience_years": 2
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (MBA / M.Tech)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Management"
+      ]
+    },
+    "responsibilities": [
+      "Design test automation frameworks",
+      "Write and execute automated UI & API test scripts",
+      "Identify, record and rigorously document bugs",
+      "Perform end-to-end regression testing",
+      "Lead and manage development teams",
+      "Mentor team members and support career growth"
+    ],
+    "key_competencies": [
+      "Attention to detail",
+      "Quality-first mindset",
+      "Boundary testing",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Negotiation",
+      "Adaptability",
+      "Team motivation"
+    ],
+    "project_requirements": {
+      "minimum_projects": 4,
+      "preferred_projects": 8,
+      "project_types": [
+        "Team-led projects",
+        "Cross-functional initiatives",
+        "Production systems",
+        "Client-facing applications"
+      ]
+    },
+    "ats_scoring_weights": {
+      "leadership": 25,
+      "project_management": 20,
+      "technical_skills": 20,
+      "experience": 15,
+      "system_design": 10,
+      "communication": 5,
+      "certifications": 5
+    },
+    "salary_range": {
+      "min": 1800000,
+      "max": 3500000,
+      "currency": "INR",
+      "lpa": "18-35 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Team incentives",
+      "Flexible work hours",
+      "Leadership training programs",
+      "Work from home options"
+    ],
+    "growth_path": [
+      "Senior Team Lead",
+      "Engineering Manager",
+      "Program Manager",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "Certified Scrum Master (CSM)",
+      "Project Management Professional (PMP)",
+      "Certified Scrum Product Owner (CSPO)",
+      "SAFe Program Consultant (SPC)"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Technical Round (System Design + Coding)",
+      "Leadership & Management Round",
+      "Project Management Scenario Round",
+      "HR / Culture Fit Round"
+    ],
+    "performance_metrics": [
+      "Team productivity",
+      "Project delivery timelines",
+      "Code quality",
+      "Team retention",
+      "Stakeholder satisfaction",
+      "Bug and issue resolution rate"
+    ],
+    "keywords_for_matching": [
+      "qa automation engineer",
+      "team lead",
+      "hiring",
+      "selenium",
+      "cypress"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Team Lead - DevOps Engineer",
+    "job_id": "IND_713C439E",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Team Lead role responsible for managing development teams, ensuring timely project delivery, mentoring engineers, and contributing to system architecture and technical decisions.",
+    "required_skills": [
+      "aws",
+      "docker",
+      "kubernetes",
+      "ci/cd",
+      "linux",
+      "agile",
+      "communication"
+    ],
+    "preferred_skills": [
+      "terraform",
+      "ansible",
+      "prometheus",
+      "grafana",
+      "bash scripting"
+    ],
+    "tools_and_technologies": [
+      "Jenkins",
+      "Kubernetes",
+      "AWS/GCP/Azure",
+      "Docker",
+      "GitLab CI"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience_years": 2
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (MBA / M.Tech)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Management"
+      ]
+    },
+    "responsibilities": [
+      "Manage CI/CD deployment pipelines",
+      "Monitor core infrastructure health",
+      "Automate complex provisioning processes",
+      "Ensure strict system security and maximum uptime",
+      "Lead and manage development teams",
+      "Mentor team members and support career growth"
+    ],
+    "key_competencies": [
+      "Process automation",
+      "Infrastructure management",
+      "Reliability engineering",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Negotiation",
+      "Adaptability",
+      "Team motivation"
+    ],
+    "project_requirements": {
+      "minimum_projects": 4,
+      "preferred_projects": 8,
+      "project_types": [
+        "Team-led projects",
+        "Cross-functional initiatives",
+        "Production systems",
+        "Client-facing applications"
+      ]
+    },
+    "ats_scoring_weights": {
+      "leadership": 25,
+      "project_management": 20,
+      "technical_skills": 20,
+      "experience": 15,
+      "system_design": 10,
+      "communication": 5,
+      "certifications": 5
+    },
+    "salary_range": {
+      "min": 1800000,
+      "max": 3500000,
+      "currency": "INR",
+      "lpa": "18-35 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Team incentives",
+      "Flexible work hours",
+      "Leadership training programs",
+      "Work from home options"
+    ],
+    "growth_path": [
+      "Senior Team Lead",
+      "Engineering Manager",
+      "Program Manager",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "Certified Scrum Master (CSM)",
+      "Project Management Professional (PMP)",
+      "Certified Scrum Product Owner (CSPO)",
+      "SAFe Program Consultant (SPC)"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Technical Round (System Design + Coding)",
+      "Leadership & Management Round",
+      "Project Management Scenario Round",
+      "HR / Culture Fit Round"
+    ],
+    "performance_metrics": [
+      "Team productivity",
+      "Project delivery timelines",
+      "Code quality",
+      "Team retention",
+      "Stakeholder satisfaction",
+      "Bug and issue resolution rate"
+    ],
+    "keywords_for_matching": [
+      "devops engineer",
+      "team lead",
+      "hiring",
+      "aws",
+      "docker"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Team Lead - Product Manager",
+    "job_id": "IND_6BA99D11",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Team Lead role responsible for managing development teams, ensuring timely project delivery, mentoring engineers, and contributing to system architecture and technical decisions.",
+    "required_skills": [
+      "agile",
+      "scrum",
+      "product strategy",
+      "jira",
+      "communication",
+      "agile",
+      "communication"
+    ],
+    "preferred_skills": [
+      "data analytics",
+      "b2b product scaling",
+      "growth hacking",
+      "ux principles"
+    ],
+    "tools_and_technologies": [
+      "Jira",
+      "Confluence",
+      "Mixpanel",
+      "Figma",
+      "Notion"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience_years": 2
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (MBA / M.Tech)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Management"
+      ]
+    },
+    "responsibilities": [
+      "Define product strategy and roadmap timelines",
+      "Gather and prioritize strict product requirements",
+      "Work closely with engineering, marketing and support",
+      "Ensure product delivery aligns with core business goals",
+      "Lead and manage development teams",
+      "Mentor team members and support career growth"
+    ],
+    "key_competencies": [
+      "Strategic thinking",
+      "Cross-functional leadership",
+      "Stakeholder management",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Negotiation",
+      "Adaptability",
+      "Team motivation"
+    ],
+    "project_requirements": {
+      "minimum_projects": 4,
+      "preferred_projects": 8,
+      "project_types": [
+        "Team-led projects",
+        "Cross-functional initiatives",
+        "Production systems",
+        "Client-facing applications"
+      ]
+    },
+    "ats_scoring_weights": {
+      "leadership": 25,
+      "project_management": 20,
+      "technical_skills": 20,
+      "experience": 15,
+      "system_design": 10,
+      "communication": 5,
+      "certifications": 5
+    },
+    "salary_range": {
+      "min": 1800000,
+      "max": 3500000,
+      "currency": "INR",
+      "lpa": "18-35 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Team incentives",
+      "Flexible work hours",
+      "Leadership training programs",
+      "Work from home options"
+    ],
+    "growth_path": [
+      "Senior Team Lead",
+      "Engineering Manager",
+      "Program Manager",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "Certified Scrum Master (CSM)",
+      "Project Management Professional (PMP)",
+      "Certified Scrum Product Owner (CSPO)",
+      "SAFe Program Consultant (SPC)"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Technical Round (System Design + Coding)",
+      "Leadership & Management Round",
+      "Project Management Scenario Round",
+      "HR / Culture Fit Round"
+    ],
+    "performance_metrics": [
+      "Team productivity",
+      "Project delivery timelines",
+      "Code quality",
+      "Team retention",
+      "Stakeholder satisfaction",
+      "Bug and issue resolution rate"
+    ],
+    "keywords_for_matching": [
+      "product manager",
+      "team lead",
+      "hiring",
+      "agile",
+      "scrum"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Team Lead - UI/UX Designer",
+    "job_id": "IND_4CB23F50",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Team Lead role responsible for managing development teams, ensuring timely project delivery, mentoring engineers, and contributing to system architecture and technical decisions.",
+    "required_skills": [
+      "figma",
+      "wireframing",
+      "prototyping",
+      "user research",
+      "agile",
+      "communication"
+    ],
+    "preferred_skills": [
+      "interaction design",
+      "adobe creative suite",
+      "user testing",
+      "information architecture"
+    ],
+    "tools_and_technologies": [
+      "Figma",
+      "Sketch",
+      "InVision",
+      "Miro",
+      "Zeplin"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience_years": 2
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (MBA / M.Tech)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Management"
+      ]
+    },
+    "responsibilities": [
+      "Create intuitive, user-centered application designs",
+      "Design rich wireframes and interactive prototypes",
+      "Conduct iterative user research and usability testing",
+      "Collaborate with frontend developers to ensure design fidelity",
+      "Lead and manage development teams",
+      "Mentor team members and support career growth"
+    ],
+    "key_competencies": [
+      "Empathy for users",
+      "Visual design instinct",
+      "Spatial awareness",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Negotiation",
+      "Adaptability",
+      "Team motivation"
+    ],
+    "project_requirements": {
+      "minimum_projects": 4,
+      "preferred_projects": 8,
+      "project_types": [
+        "Team-led projects",
+        "Cross-functional initiatives",
+        "Production systems",
+        "Client-facing applications"
+      ]
+    },
+    "ats_scoring_weights": {
+      "leadership": 25,
+      "project_management": 20,
+      "technical_skills": 20,
+      "experience": 15,
+      "system_design": 10,
+      "communication": 5,
+      "certifications": 5
+    },
+    "salary_range": {
+      "min": 1800000,
+      "max": 3500000,
+      "currency": "INR",
+      "lpa": "18-35 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Team incentives",
+      "Flexible work hours",
+      "Leadership training programs",
+      "Work from home options"
+    ],
+    "growth_path": [
+      "Senior Team Lead",
+      "Engineering Manager",
+      "Program Manager",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "Certified Scrum Master (CSM)",
+      "Project Management Professional (PMP)",
+      "Certified Scrum Product Owner (CSPO)",
+      "SAFe Program Consultant (SPC)"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Technical Round (System Design + Coding)",
+      "Leadership & Management Round",
+      "Project Management Scenario Round",
+      "HR / Culture Fit Round"
+    ],
+    "performance_metrics": [
+      "Team productivity",
+      "Project delivery timelines",
+      "Code quality",
+      "Team retention",
+      "Stakeholder satisfaction",
+      "Bug and issue resolution rate"
+    ],
+    "keywords_for_matching": [
+      "ui/ux designer",
+      "team lead",
+      "hiring",
+      "figma",
+      "wireframing"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Team Lead - Business Analyst",
+    "job_id": "IND_E54F0584",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Team Lead role responsible for managing development teams, ensuring timely project delivery, mentoring engineers, and contributing to system architecture and technical decisions.",
+    "required_skills": [
+      "sql",
+      "excel",
+      "requirements gathering",
+      "communication",
+      "agile",
+      "communication"
+    ],
+    "preferred_skills": [
+      "powerbi",
+      "tableau",
+      "advanced excel",
+      "agile methodologies",
+      "process modeling"
+    ],
+    "tools_and_technologies": [
+      "Excel",
+      "SQL Developer",
+      "Jira",
+      "Lucidchart",
+      "Salesforce"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience_years": 2
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (MBA / M.Tech)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Management"
+      ]
+    },
+    "responsibilities": [
+      "Analyze complex business needs and technical requirements",
+      "Create detailed business analysis and outlining core problems",
+      "Perform data mapping strategy and technical forecasting",
+      "Act as a liaison between business and technical teams",
+      "Lead and manage development teams",
+      "Mentor team members and support career growth"
+    ],
+    "key_competencies": [
+      "Business acumen",
+      "Requirements gathering",
+      "Risk analysis",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Negotiation",
+      "Adaptability",
+      "Team motivation"
+    ],
+    "project_requirements": {
+      "minimum_projects": 4,
+      "preferred_projects": 8,
+      "project_types": [
+        "Team-led projects",
+        "Cross-functional initiatives",
+        "Production systems",
+        "Client-facing applications"
+      ]
+    },
+    "ats_scoring_weights": {
+      "leadership": 25,
+      "project_management": 20,
+      "technical_skills": 20,
+      "experience": 15,
+      "system_design": 10,
+      "communication": 5,
+      "certifications": 5
+    },
+    "salary_range": {
+      "min": 1800000,
+      "max": 3500000,
+      "currency": "INR",
+      "lpa": "18-35 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Team incentives",
+      "Flexible work hours",
+      "Leadership training programs",
+      "Work from home options"
+    ],
+    "growth_path": [
+      "Senior Team Lead",
+      "Engineering Manager",
+      "Program Manager",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "Certified Scrum Master (CSM)",
+      "Project Management Professional (PMP)",
+      "Certified Scrum Product Owner (CSPO)",
+      "SAFe Program Consultant (SPC)"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Technical Round (System Design + Coding)",
+      "Leadership & Management Round",
+      "Project Management Scenario Round",
+      "HR / Culture Fit Round"
+    ],
+    "performance_metrics": [
+      "Team productivity",
+      "Project delivery timelines",
+      "Code quality",
+      "Team retention",
+      "Stakeholder satisfaction",
+      "Bug and issue resolution rate"
+    ],
+    "keywords_for_matching": [
+      "business analyst",
+      "team lead",
+      "hiring",
+      "sql",
+      "excel"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Team Lead - Security Engineer",
+    "job_id": "IND_7DFEA8D0",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Team Lead role responsible for managing development teams, ensuring timely project delivery, mentoring engineers, and contributing to system architecture and technical decisions.",
+    "required_skills": [
+      "cybersecurity",
+      "penetration testing",
+      "network security",
+      "compliance",
+      "agile",
+      "communication"
+    ],
+    "preferred_skills": [
+      "ethical hacking",
+      "cissp",
+      "owasp",
+      "cloud security",
+      "cryptography"
+    ],
+    "tools_and_technologies": [
+      "Kali Linux",
+      "Burp Suite",
+      "Wireshark",
+      "Metasploit",
+      "Nessus"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience_years": 2
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (MBA / M.Tech)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Management"
+      ]
+    },
+    "responsibilities": [
+      "Actively identify vulnerabilities in the software stack",
+      "Perform complex penetration testing",
+      "Implement strict security policies and protocols",
+      "Monitor network telemetry for immediate security breaches",
+      "Lead and manage development teams",
+      "Mentor team members and support career growth"
+    ],
+    "key_competencies": [
+      "Risk assessment",
+      "Threat modeling",
+      "Forensic analysis",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Negotiation",
+      "Adaptability",
+      "Team motivation"
+    ],
+    "project_requirements": {
+      "minimum_projects": 4,
+      "preferred_projects": 8,
+      "project_types": [
+        "Team-led projects",
+        "Cross-functional initiatives",
+        "Production systems",
+        "Client-facing applications"
+      ]
+    },
+    "ats_scoring_weights": {
+      "leadership": 25,
+      "project_management": 20,
+      "technical_skills": 20,
+      "experience": 15,
+      "system_design": 10,
+      "communication": 5,
+      "certifications": 5
+    },
+    "salary_range": {
+      "min": 1800000,
+      "max": 3500000,
+      "currency": "INR",
+      "lpa": "18-35 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Team incentives",
+      "Flexible work hours",
+      "Leadership training programs",
+      "Work from home options"
+    ],
+    "growth_path": [
+      "Senior Team Lead",
+      "Engineering Manager",
+      "Program Manager",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "Certified Scrum Master (CSM)",
+      "Project Management Professional (PMP)",
+      "Certified Scrum Product Owner (CSPO)",
+      "SAFe Program Consultant (SPC)"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Technical Round (System Design + Coding)",
+      "Leadership & Management Round",
+      "Project Management Scenario Round",
+      "HR / Culture Fit Round"
+    ],
+    "performance_metrics": [
+      "Team productivity",
+      "Project delivery timelines",
+      "Code quality",
+      "Team retention",
+      "Stakeholder satisfaction",
+      "Bug and issue resolution rate"
+    ],
+    "keywords_for_matching": [
+      "security engineer",
+      "team lead",
+      "hiring",
+      "cybersecurity",
+      "penetration testing"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  }
+]

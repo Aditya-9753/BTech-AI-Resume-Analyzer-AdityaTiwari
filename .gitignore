@@ -1,0 +1,321 @@
+# ==============================================================================
+#  AI Resume Analyzer — .gitignore
+#  Covers: Python/FastAPI backend, React/Vite frontend, Docker, MongoDB, OS
+# ==============================================================================
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# ENVIRONMENT & SECRETS  ← Never commit these
+# ──────────────────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example          # keep the example template
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# PYTHON / FASTAPI BACKEND
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Byte-compiled / optimised / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# Distribution / packaging
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Profiling
+*.prof
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# mypy / pyright / ruff
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyright/
+.ruff_cache/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath
+*.sage.py
+
+# Spyder
+.spyderproject.db
+.spyproject/
+
+# Rope
+.ropeproject/
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# NLP / ML MODELS & DATA
+# ──────────────────────────────────────────────────────────────────────────────
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin          # HuggingFace model weights
+models/
+model_cache/
+.cache/
+huggingface_cache/
+sentence_transformers_cache/
+spacy_models/
+nltk_data/
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# FILE UPLOADS (user data — never commit)
+# ──────────────────────────────────────────────────────────────────────────────
+backend/uploads/
+uploads/
+*.pdf
+*.docx
+*.doc
+*.resume
+resumes/
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# LOGS
+# ──────────────────────────────────────────────────────────────────────────────
+*.log
+*.log.*
+logs/
+backend/logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# NODE.JS / REACT / VITE FRONTEND
+# ──────────────────────────────────────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+.npm
+
+# Build output
+dist/
+build/
+frontend/dist/
+.vite/
+.vite-cache/
+
+# Package manager locks (keep one — commit either yarn.lock OR package-lock.json)
+# Uncomment the one you DO NOT use:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Nuxt / Next / Remix (future-proofing)
+.nuxt/
+.next/
+.output/
+.cache/
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+.vercel
+
+# Storybook
+storybook-static/
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# DOCKER
+# ──────────────────────────────────────────────────────────────────────────────
+docker-compose.override.yml
+.docker/
+mongodb_data/
+mongo_data/
+data/
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# PROJECT-SPECIFIC TEMP & DEV FILES
+# ──────────────────────────────────────────────────────────────────────────────
+temp.txt
+temp_raw.txt
+temp_*/
+tmp/
+scratch/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# INTERNAL DOCUMENTATION (not for public repo)
+# ──────────────────────────────────────────────────────────────────────────────
+FRONTEND_ENHANCEMENTS_SUMMARY.md
+FRONTEND_MODIFICATIONS_SUMMARY.md
+IMPLEMENTATION_SUMMARY.md
+MONGODB_AGGREGATION_REFERENCE.md
+NOTE_TO_USER.md
+PROJECT_COMPLETION_STATUS.md
+UPGRADE_COMPLETE.md
+QUICK_REFERENCE.md
+QUICK_REFERENCE_ROLES.md
+QUICK_START.md
+QUICK_START_ENHANCED_ANALYSIS.md
+ROLE_BASED_AUTH_GUIDE.md
+backend/BACKEND_SETUP.md
+
+# Test scripts (dev-only)
+test_enhanced_analysis.py
+backend/create_test_user.py
+backend/fix_admin_role.py
+backend/download_models.py
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# IDEs & EDITORS
+# ──────────────────────────────────────────────────────────────────────────────
+
+# JetBrains (PyCharm, WebStorm, IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+!.vscode/extensions.json   # keep recommended extensions list
+*.code-workspace
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# Vim / Neovim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+tags
+[._]*.un~
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# OPERATING SYSTEM
+# ──────────────────────────────────────────────────────────────────────────────
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# MISCELLANEOUS
+# ──────────────────────────────────────────────────────────────────────────────
+*.gz
+*.zip
+*.tar
+*.rar
+*.7z

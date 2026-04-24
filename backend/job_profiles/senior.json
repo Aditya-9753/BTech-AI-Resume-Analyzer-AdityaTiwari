@@ -1,0 +1,1399 @@
+[
+  {
+    "role": "Senior Software Developer",
+    "job_id": "IND_SENIOR_DEV_001",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/Remote/On-site)",
+    "description": "Senior developer role for professionals with 6-10 years of experience, responsible for leading technical initiatives, designing scalable architectures, mentoring teams, and driving engineering excellence.",
+    "required_skills": [
+      "python",
+      "javascript",
+      "java",
+      "system design",
+      "software architecture",
+      "microservices",
+      "kubernetes",
+      "docker",
+      "aws",
+      "azure",
+      "distributed systems",
+      "performance optimization",
+      "security",
+      "scalability",
+      "ci/cd",
+      "monitoring",
+      "logging",
+      "agile",
+      "technical leadership"
+    ],
+    "preferred_skills": [
+      "system architecture",
+      "cloud computing",
+      "graphql",
+      "nosql",
+      "ci/cd understanding"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Docker",
+      "Postman",
+      "Git",
+      "Jira"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience": true
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Write robust, scalable, and secure software applications",
+      "Participate in comprehensive code reviews and architecture planning",
+      "Debug complex production issues and performance bottlenecks",
+      "Collaborate dynamically across multidisciplinary agile teams",
+      "Mentor and guide junior and mid-level developers"
+    ],
+    "key_competencies": [
+      "Logical reasoning",
+      "Software engineering principles",
+      "Code modularity",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Ownership mindset",
+      "Communication",
+      "Conflict resolution"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale systems",
+        "Distributed architectures",
+        "Cloud-native applications",
+        "High-performance systems",
+        "Cross-team projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture": 25,
+      "experience": 20,
+      "skills_match": 20,
+      "system_design": 15,
+      "leadership": 10,
+      "projects": 5,
+      "certifications": 3,
+      "soft_skills": 2
+    },
+    "salary_range": {
+      "min": 1500000,
+      "max": 4000000,
+      "currency": "INR",
+      "lpa": "15-40 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Stock options (ESOPs)",
+      "Flexible work hours",
+      "Remote work options",
+      "Learning & certification budget"
+    ],
+    "growth_path": [
+      "Principal Engineer",
+      "Staff Engineer",
+      "Engineering Manager",
+      "Architect",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect Professional",
+      "Certified Kubernetes Administrator (CKA)",
+      "Google Cloud Architect",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Advanced Coding Round",
+      "System Design Round",
+      "Architecture Discussion",
+      "Managerial / Leadership Round",
+      "HR Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Architecture quality",
+      "Team mentorship impact",
+      "Code quality and standards",
+      "Delivery efficiency",
+      "Incident resolution time"
+    ],
+    "keywords_for_matching": [
+      "senior developer",
+      "senior software engineer",
+      "sde3",
+      "tech lead",
+      "backend senior developer",
+      "full stack senior engineer"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Senior - Frontend Developer",
+    "job_id": "IND_DF63C6A1",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/Remote/On-site)",
+    "description": "Senior developer role for professionals with 6-10 years of experience, responsible for leading technical initiatives, designing scalable architectures, mentoring teams, and driving engineering excellence.",
+    "required_skills": [
+      "javascript",
+      "react",
+      "html",
+      "css",
+      "vue",
+      "frontend architecture",
+      "agile"
+    ],
+    "preferred_skills": [
+      "typescript",
+      "next.js",
+      "tailwind css",
+      "webpack",
+      "jest",
+      "web performance"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Figma",
+      "Chrome DevTools",
+      "npm",
+      "Postman",
+      "Lighthouse"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience": true
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Develop user-facing responsive features",
+      "Build reusable frontend components",
+      "Ensure technical feasibility of UI/UX designs",
+      "Optimize client-side application for maximum speed",
+      "Mentor and guide junior and mid-level developers"
+    ],
+    "key_competencies": [
+      "Pixel-perfect attention to detail",
+      "User-centric mindset",
+      "Cross-browser compatibility",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Ownership mindset",
+      "Communication",
+      "Conflict resolution"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale systems",
+        "Distributed architectures",
+        "Cloud-native applications",
+        "High-performance systems",
+        "Cross-team projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture": 25,
+      "experience": 20,
+      "skills_match": 20,
+      "system_design": 15,
+      "leadership": 10,
+      "projects": 5,
+      "certifications": 3,
+      "soft_skills": 2
+    },
+    "salary_range": {
+      "min": 1500000,
+      "max": 4000000,
+      "currency": "INR",
+      "lpa": "15-40 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Stock options (ESOPs)",
+      "Flexible work hours",
+      "Remote work options",
+      "Learning & certification budget"
+    ],
+    "growth_path": [
+      "Principal Engineer",
+      "Staff Engineer",
+      "Engineering Manager",
+      "Architect",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect Professional",
+      "Certified Kubernetes Administrator (CKA)",
+      "Google Cloud Architect",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Advanced Coding Round",
+      "System Design Round",
+      "Architecture Discussion",
+      "Managerial / Leadership Round",
+      "HR Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Architecture quality",
+      "Team mentorship impact",
+      "Code quality and standards",
+      "Delivery efficiency",
+      "Incident resolution time"
+    ],
+    "keywords_for_matching": [
+      "frontend developer",
+      "senior",
+      "hiring",
+      "javascript",
+      "react"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Senior - Backend Engineer",
+    "job_id": "IND_33C0870B",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/Remote/On-site)",
+    "description": "Senior developer role for professionals with 6-10 years of experience, responsible for leading technical initiatives, designing scalable architectures, mentoring teams, and driving engineering excellence.",
+    "required_skills": [
+      "python",
+      "java",
+      "node.js",
+      "sql",
+      "apis",
+      "system design",
+      "agile"
+    ],
+    "preferred_skills": [
+      "golang",
+      "rust",
+      "grpc",
+      "graphql",
+      "redis",
+      "kafka",
+      "elasticsearch"
+    ],
+    "tools_and_technologies": [
+      "IntelliJ/PyCharm",
+      "Docker",
+      "Postman",
+      "AWS/Azure Config",
+      "Datadog",
+      "Swagger"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience": true
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Design and build scalable RESTful APIs",
+      "Optimize complex database queries",
+      "Implement robust security and data protection",
+      "Integrate data storage and caching solutions",
+      "Mentor and guide junior and mid-level developers"
+    ],
+    "key_competencies": [
+      "System design",
+      "Performance optimization",
+      "Scalability planning",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Ownership mindset",
+      "Communication",
+      "Conflict resolution"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale systems",
+        "Distributed architectures",
+        "Cloud-native applications",
+        "High-performance systems",
+        "Cross-team projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture": 25,
+      "experience": 20,
+      "skills_match": 20,
+      "system_design": 15,
+      "leadership": 10,
+      "projects": 5,
+      "certifications": 3,
+      "soft_skills": 2
+    },
+    "salary_range": {
+      "min": 1500000,
+      "max": 4000000,
+      "currency": "INR",
+      "lpa": "15-40 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Stock options (ESOPs)",
+      "Flexible work hours",
+      "Remote work options",
+      "Learning & certification budget"
+    ],
+    "growth_path": [
+      "Principal Engineer",
+      "Staff Engineer",
+      "Engineering Manager",
+      "Architect",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect Professional",
+      "Certified Kubernetes Administrator (CKA)",
+      "Google Cloud Architect",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Advanced Coding Round",
+      "System Design Round",
+      "Architecture Discussion",
+      "Managerial / Leadership Round",
+      "HR Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Architecture quality",
+      "Team mentorship impact",
+      "Code quality and standards",
+      "Delivery efficiency",
+      "Incident resolution time"
+    ],
+    "keywords_for_matching": [
+      "backend engineer",
+      "senior",
+      "hiring",
+      "python",
+      "java"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Senior - Data Scientist",
+    "job_id": "IND_21ACB780",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/Remote/On-site)",
+    "description": "Senior developer role for professionals with 6-10 years of experience, responsible for leading technical initiatives, designing scalable architectures, mentoring teams, and driving engineering excellence.",
+    "required_skills": [
+      "python",
+      "machine learning",
+      "sql",
+      "pandas",
+      "data analysis",
+      "agile"
+    ],
+    "preferred_skills": [
+      "tensorflow",
+      "pytorch",
+      "hadoop",
+      "spark",
+      "nlp",
+      "computer vision"
+    ],
+    "tools_and_technologies": [
+      "Jupyter",
+      "Tableau",
+      "AWS SageMaker",
+      "Git",
+      "PowerBI"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience": true
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Build and deploy predictive machine learning models",
+      "Analyze large amounts of data to discover trends",
+      "Present information using data visualization techniques",
+      "Propose solutions and strategies to business challenges",
+      "Mentor and guide junior and mid-level developers"
+    ],
+    "key_competencies": [
+      "Analytical thinking",
+      "Mathematical aptitude",
+      "Statistical modeling",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Ownership mindset",
+      "Communication",
+      "Conflict resolution"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale systems",
+        "Distributed architectures",
+        "Cloud-native applications",
+        "High-performance systems",
+        "Cross-team projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture": 25,
+      "experience": 20,
+      "skills_match": 20,
+      "system_design": 15,
+      "leadership": 10,
+      "projects": 5,
+      "certifications": 3,
+      "soft_skills": 2
+    },
+    "salary_range": {
+      "min": 1500000,
+      "max": 4000000,
+      "currency": "INR",
+      "lpa": "15-40 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Stock options (ESOPs)",
+      "Flexible work hours",
+      "Remote work options",
+      "Learning & certification budget"
+    ],
+    "growth_path": [
+      "Principal Engineer",
+      "Staff Engineer",
+      "Engineering Manager",
+      "Architect",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect Professional",
+      "Certified Kubernetes Administrator (CKA)",
+      "Google Cloud Architect",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Advanced Coding Round",
+      "System Design Round",
+      "Architecture Discussion",
+      "Managerial / Leadership Round",
+      "HR Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Architecture quality",
+      "Team mentorship impact",
+      "Code quality and standards",
+      "Delivery efficiency",
+      "Incident resolution time"
+    ],
+    "keywords_for_matching": [
+      "data scientist",
+      "senior",
+      "hiring",
+      "python",
+      "machine learning"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Senior - QA Automation Engineer",
+    "job_id": "IND_26A5398F",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/Remote/On-site)",
+    "description": "Senior developer role for professionals with 6-10 years of experience, responsible for leading technical initiatives, designing scalable architectures, mentoring teams, and driving engineering excellence.",
+    "required_skills": [
+      "selenium",
+      "cypress",
+      "automation",
+      "testing",
+      "quality assurance",
+      "agile"
+    ],
+    "preferred_skills": [
+      "appium",
+      "jmeter",
+      "jenkins",
+      "python scripting",
+      "api testing"
+    ],
+    "tools_and_technologies": [
+      "Selenium",
+      "Jira",
+      "Postman",
+      "Cypress",
+      "TestRail"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience": true
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Design test automation frameworks",
+      "Write and execute automated UI & API test scripts",
+      "Identify, record and rigorously document bugs",
+      "Perform end-to-end regression testing",
+      "Mentor and guide junior and mid-level developers"
+    ],
+    "key_competencies": [
+      "Attention to detail",
+      "Quality-first mindset",
+      "Boundary testing",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Ownership mindset",
+      "Communication",
+      "Conflict resolution"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale systems",
+        "Distributed architectures",
+        "Cloud-native applications",
+        "High-performance systems",
+        "Cross-team projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture": 25,
+      "experience": 20,
+      "skills_match": 20,
+      "system_design": 15,
+      "leadership": 10,
+      "projects": 5,
+      "certifications": 3,
+      "soft_skills": 2
+    },
+    "salary_range": {
+      "min": 1500000,
+      "max": 4000000,
+      "currency": "INR",
+      "lpa": "15-40 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Stock options (ESOPs)",
+      "Flexible work hours",
+      "Remote work options",
+      "Learning & certification budget"
+    ],
+    "growth_path": [
+      "Principal Engineer",
+      "Staff Engineer",
+      "Engineering Manager",
+      "Architect",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect Professional",
+      "Certified Kubernetes Administrator (CKA)",
+      "Google Cloud Architect",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Advanced Coding Round",
+      "System Design Round",
+      "Architecture Discussion",
+      "Managerial / Leadership Round",
+      "HR Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Architecture quality",
+      "Team mentorship impact",
+      "Code quality and standards",
+      "Delivery efficiency",
+      "Incident resolution time"
+    ],
+    "keywords_for_matching": [
+      "qa automation engineer",
+      "senior",
+      "hiring",
+      "selenium",
+      "cypress"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Senior - DevOps Engineer",
+    "job_id": "IND_B15E9627",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/Remote/On-site)",
+    "description": "Senior developer role for professionals with 6-10 years of experience, responsible for leading technical initiatives, designing scalable architectures, mentoring teams, and driving engineering excellence.",
+    "required_skills": [
+      "aws",
+      "docker",
+      "kubernetes",
+      "ci/cd",
+      "linux",
+      "agile"
+    ],
+    "preferred_skills": [
+      "terraform",
+      "ansible",
+      "prometheus",
+      "grafana",
+      "bash scripting"
+    ],
+    "tools_and_technologies": [
+      "Jenkins",
+      "Kubernetes",
+      "AWS/GCP/Azure",
+      "Docker",
+      "GitLab CI"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience": true
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Manage CI/CD deployment pipelines",
+      "Monitor core infrastructure health",
+      "Automate complex provisioning processes",
+      "Ensure strict system security and maximum uptime",
+      "Mentor and guide junior and mid-level developers"
+    ],
+    "key_competencies": [
+      "Process automation",
+      "Infrastructure management",
+      "Reliability engineering",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Ownership mindset",
+      "Communication",
+      "Conflict resolution"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale systems",
+        "Distributed architectures",
+        "Cloud-native applications",
+        "High-performance systems",
+        "Cross-team projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture": 25,
+      "experience": 20,
+      "skills_match": 20,
+      "system_design": 15,
+      "leadership": 10,
+      "projects": 5,
+      "certifications": 3,
+      "soft_skills": 2
+    },
+    "salary_range": {
+      "min": 1500000,
+      "max": 4000000,
+      "currency": "INR",
+      "lpa": "15-40 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Stock options (ESOPs)",
+      "Flexible work hours",
+      "Remote work options",
+      "Learning & certification budget"
+    ],
+    "growth_path": [
+      "Principal Engineer",
+      "Staff Engineer",
+      "Engineering Manager",
+      "Architect",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect Professional",
+      "Certified Kubernetes Administrator (CKA)",
+      "Google Cloud Architect",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Advanced Coding Round",
+      "System Design Round",
+      "Architecture Discussion",
+      "Managerial / Leadership Round",
+      "HR Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Architecture quality",
+      "Team mentorship impact",
+      "Code quality and standards",
+      "Delivery efficiency",
+      "Incident resolution time"
+    ],
+    "keywords_for_matching": [
+      "devops engineer",
+      "senior",
+      "hiring",
+      "aws",
+      "docker"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Senior - Product Manager",
+    "job_id": "IND_6D81BDB2",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/Remote/On-site)",
+    "description": "Senior developer role for professionals with 6-10 years of experience, responsible for leading technical initiatives, designing scalable architectures, mentoring teams, and driving engineering excellence.",
+    "required_skills": [
+      "agile",
+      "scrum",
+      "product strategy",
+      "jira",
+      "communication",
+      "agile"
+    ],
+    "preferred_skills": [
+      "data analytics",
+      "b2b product scaling",
+      "growth hacking",
+      "ux principles"
+    ],
+    "tools_and_technologies": [
+      "Jira",
+      "Confluence",
+      "Mixpanel",
+      "Figma",
+      "Notion"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience": true
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Define product strategy and roadmap timelines",
+      "Gather and prioritize strict product requirements",
+      "Work closely with engineering, marketing and support",
+      "Ensure product delivery aligns with core business goals",
+      "Mentor and guide junior and mid-level developers"
+    ],
+    "key_competencies": [
+      "Strategic thinking",
+      "Cross-functional leadership",
+      "Stakeholder management",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Ownership mindset",
+      "Communication",
+      "Conflict resolution"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale systems",
+        "Distributed architectures",
+        "Cloud-native applications",
+        "High-performance systems",
+        "Cross-team projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture": 25,
+      "experience": 20,
+      "skills_match": 20,
+      "system_design": 15,
+      "leadership": 10,
+      "projects": 5,
+      "certifications": 3,
+      "soft_skills": 2
+    },
+    "salary_range": {
+      "min": 1500000,
+      "max": 4000000,
+      "currency": "INR",
+      "lpa": "15-40 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Stock options (ESOPs)",
+      "Flexible work hours",
+      "Remote work options",
+      "Learning & certification budget"
+    ],
+    "growth_path": [
+      "Principal Engineer",
+      "Staff Engineer",
+      "Engineering Manager",
+      "Architect",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect Professional",
+      "Certified Kubernetes Administrator (CKA)",
+      "Google Cloud Architect",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Advanced Coding Round",
+      "System Design Round",
+      "Architecture Discussion",
+      "Managerial / Leadership Round",
+      "HR Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Architecture quality",
+      "Team mentorship impact",
+      "Code quality and standards",
+      "Delivery efficiency",
+      "Incident resolution time"
+    ],
+    "keywords_for_matching": [
+      "product manager",
+      "senior",
+      "hiring",
+      "agile",
+      "scrum"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Senior - UI/UX Designer",
+    "job_id": "IND_ED314060",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/Remote/On-site)",
+    "description": "Senior developer role for professionals with 6-10 years of experience, responsible for leading technical initiatives, designing scalable architectures, mentoring teams, and driving engineering excellence.",
+    "required_skills": [
+      "figma",
+      "wireframing",
+      "prototyping",
+      "user research",
+      "agile"
+    ],
+    "preferred_skills": [
+      "interaction design",
+      "adobe creative suite",
+      "user testing",
+      "information architecture"
+    ],
+    "tools_and_technologies": [
+      "Figma",
+      "Sketch",
+      "InVision",
+      "Miro",
+      "Zeplin"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience": true
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Create intuitive, user-centered application designs",
+      "Design rich wireframes and interactive prototypes",
+      "Conduct iterative user research and usability testing",
+      "Collaborate with frontend developers to ensure design fidelity",
+      "Mentor and guide junior and mid-level developers"
+    ],
+    "key_competencies": [
+      "Empathy for users",
+      "Visual design instinct",
+      "Spatial awareness",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Ownership mindset",
+      "Communication",
+      "Conflict resolution"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale systems",
+        "Distributed architectures",
+        "Cloud-native applications",
+        "High-performance systems",
+        "Cross-team projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture": 25,
+      "experience": 20,
+      "skills_match": 20,
+      "system_design": 15,
+      "leadership": 10,
+      "projects": 5,
+      "certifications": 3,
+      "soft_skills": 2
+    },
+    "salary_range": {
+      "min": 1500000,
+      "max": 4000000,
+      "currency": "INR",
+      "lpa": "15-40 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Stock options (ESOPs)",
+      "Flexible work hours",
+      "Remote work options",
+      "Learning & certification budget"
+    ],
+    "growth_path": [
+      "Principal Engineer",
+      "Staff Engineer",
+      "Engineering Manager",
+      "Architect",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect Professional",
+      "Certified Kubernetes Administrator (CKA)",
+      "Google Cloud Architect",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Advanced Coding Round",
+      "System Design Round",
+      "Architecture Discussion",
+      "Managerial / Leadership Round",
+      "HR Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Architecture quality",
+      "Team mentorship impact",
+      "Code quality and standards",
+      "Delivery efficiency",
+      "Incident resolution time"
+    ],
+    "keywords_for_matching": [
+      "ui/ux designer",
+      "senior",
+      "hiring",
+      "figma",
+      "wireframing"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Senior - Business Analyst",
+    "job_id": "IND_62F2ABA2",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/Remote/On-site)",
+    "description": "Senior developer role for professionals with 6-10 years of experience, responsible for leading technical initiatives, designing scalable architectures, mentoring teams, and driving engineering excellence.",
+    "required_skills": [
+      "sql",
+      "excel",
+      "requirements gathering",
+      "communication",
+      "agile"
+    ],
+    "preferred_skills": [
+      "powerbi",
+      "tableau",
+      "advanced excel",
+      "agile methodologies",
+      "process modeling"
+    ],
+    "tools_and_technologies": [
+      "Excel",
+      "SQL Developer",
+      "Jira",
+      "Lucidchart",
+      "Salesforce"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience": true
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Analyze complex business needs and technical requirements",
+      "Create detailed business analysis and outlining core problems",
+      "Perform data mapping strategy and technical forecasting",
+      "Act as a liaison between business and technical teams",
+      "Mentor and guide junior and mid-level developers"
+    ],
+    "key_competencies": [
+      "Business acumen",
+      "Requirements gathering",
+      "Risk analysis",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Ownership mindset",
+      "Communication",
+      "Conflict resolution"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale systems",
+        "Distributed architectures",
+        "Cloud-native applications",
+        "High-performance systems",
+        "Cross-team projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture": 25,
+      "experience": 20,
+      "skills_match": 20,
+      "system_design": 15,
+      "leadership": 10,
+      "projects": 5,
+      "certifications": 3,
+      "soft_skills": 2
+    },
+    "salary_range": {
+      "min": 1500000,
+      "max": 4000000,
+      "currency": "INR",
+      "lpa": "15-40 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Stock options (ESOPs)",
+      "Flexible work hours",
+      "Remote work options",
+      "Learning & certification budget"
+    ],
+    "growth_path": [
+      "Principal Engineer",
+      "Staff Engineer",
+      "Engineering Manager",
+      "Architect",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect Professional",
+      "Certified Kubernetes Administrator (CKA)",
+      "Google Cloud Architect",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Advanced Coding Round",
+      "System Design Round",
+      "Architecture Discussion",
+      "Managerial / Leadership Round",
+      "HR Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Architecture quality",
+      "Team mentorship impact",
+      "Code quality and standards",
+      "Delivery efficiency",
+      "Incident resolution time"
+    ],
+    "keywords_for_matching": [
+      "business analyst",
+      "senior",
+      "hiring",
+      "sql",
+      "excel"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Senior - Security Engineer",
+    "job_id": "IND_9BD986D2",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/Remote/On-site)",
+    "description": "Senior developer role for professionals with 6-10 years of experience, responsible for leading technical initiatives, designing scalable architectures, mentoring teams, and driving engineering excellence.",
+    "required_skills": [
+      "cybersecurity",
+      "penetration testing",
+      "network security",
+      "compliance",
+      "agile"
+    ],
+    "preferred_skills": [
+      "ethical hacking",
+      "cissp",
+      "owasp",
+      "cloud security",
+      "cryptography"
+    ],
+    "tools_and_technologies": [
+      "Kali Linux",
+      "Burp Suite",
+      "Wireshark",
+      "Metasploit",
+      "Nessus"
+    ],
+    "experience": {
+      "min_years": 6,
+      "max_years": 10,
+      "leadership_experience": true
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Actively identify vulnerabilities in the software stack",
+      "Perform complex penetration testing",
+      "Implement strict security policies and protocols",
+      "Monitor network telemetry for immediate security breaches",
+      "Mentor and guide junior and mid-level developers"
+    ],
+    "key_competencies": [
+      "Risk assessment",
+      "Threat modeling",
+      "Forensic analysis",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Decision making",
+      "Ownership mindset",
+      "Communication",
+      "Conflict resolution"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale systems",
+        "Distributed architectures",
+        "Cloud-native applications",
+        "High-performance systems",
+        "Cross-team projects"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture": 25,
+      "experience": 20,
+      "skills_match": 20,
+      "system_design": 15,
+      "leadership": 10,
+      "projects": 5,
+      "certifications": 3,
+      "soft_skills": 2
+    },
+    "salary_range": {
+      "min": 1500000,
+      "max": 4000000,
+      "currency": "INR",
+      "lpa": "15-40 LPA"
+    },
+    "benefits": [
+      "Health insurance (family)",
+      "Performance bonus",
+      "Stock options (ESOPs)",
+      "Flexible work hours",
+      "Remote work options",
+      "Learning & certification budget"
+    ],
+    "growth_path": [
+      "Principal Engineer",
+      "Staff Engineer",
+      "Engineering Manager",
+      "Architect",
+      "Director of Engineering"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect Professional",
+      "Certified Kubernetes Administrator (CKA)",
+      "Google Cloud Architect",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Advanced Coding Round",
+      "System Design Round",
+      "Architecture Discussion",
+      "Managerial / Leadership Round",
+      "HR Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Architecture quality",
+      "Team mentorship impact",
+      "Code quality and standards",
+      "Delivery efficiency",
+      "Incident resolution time"
+    ],
+    "keywords_for_matching": [
+      "security engineer",
+      "senior",
+      "hiring",
+      "cybersecurity",
+      "penetration testing"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  }
+]

@@ -1,0 +1,604 @@
+[
+  {
+    "role": "Software Developer - Fresher",
+    "job_id": "IND_FRESHER_DEV_001",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Remote/Hybrid)",
+    "description": "Entry-level developer role focused on building scalable web applications.",
+    "required_skills": [
+      "python",
+      "java",
+      "javascript",
+      "sql",
+      "data structures",
+      "algorithms"
+    ],
+    "preferred_skills": [
+      "system architecture",
+      "cloud computing",
+      "graphql",
+      "nosql",
+      "ci/cd understanding"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Docker",
+      "Postman",
+      "Git",
+      "Jira"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 1
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred_fields": [
+        "CSE",
+        "IT"
+      ]
+    },
+    "responsibilities": [
+      "Write robust, scalable, and secure software applications",
+      "Participate in comprehensive code reviews and architecture planning",
+      "Debug complex production issues and performance bottlenecks",
+      "Collaborate dynamically across multidisciplinary agile teams"
+    ],
+    "key_competencies": [
+      "Logical reasoning",
+      "Software engineering principles",
+      "Code modularity",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Adaptability",
+      "Learning attitude"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2,
+      "preferred_projects": 3
+    },
+    "ats_scoring_weights": {
+      "skills_match": 40,
+      "projects": 25,
+      "education": 10,
+      "certifications": 10,
+      "experience": 5,
+      "soft_skills": 10
+    },
+    "salary_range": {
+      "min": 300000,
+      "max": 800000,
+      "currency": "INR",
+      "lpa": "3-8 LPA"
+    },
+    "benefits": [
+      "WFH",
+      "Health Insurance",
+      "Learning Budget"
+    ],
+    "growth_path": [
+      "Junior Dev",
+      "SDE-1",
+      "SDE-2",
+      "Senior Dev"
+    ],
+    "certifications_helpful": [
+      "AWS Cloud Practitioner"
+    ],
+    "selection_process": [
+      "Resume Screening",
+      "Coding Test",
+      "Interview"
+    ],
+    "keywords_for_matching": [
+      "fresher developer",
+      "software engineer fresher"
+    ],
+    "status": "active"
+  },
+  {
+    "role": "Frontend Developer - Fresher",
+    "job_id": "IND_FRESHER_FE_002",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India",
+    "required_skills": [
+      "html",
+      "css",
+      "javascript",
+      "react"
+    ],
+    "preferred_skills": [
+      "typescript",
+      "next.js",
+      "tailwind css",
+      "webpack",
+      "jest",
+      "web performance"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Figma",
+      "Chrome DevTools",
+      "npm",
+      "Postman",
+      "Lighthouse"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 1
+    },
+    "education": {
+      "minimum": "Bachelor's Degree"
+    },
+    "responsibilities": [
+      "Develop user-facing responsive features",
+      "Build reusable frontend components",
+      "Ensure technical feasibility of UI/UX designs",
+      "Optimize client-side application for maximum speed"
+    ],
+    "key_competencies": [
+      "Pixel-perfect attention to detail",
+      "User-centric mindset",
+      "Cross-browser compatibility",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Attention to detail"
+    ],
+    "project_requirements": {
+      "minimum_projects": 2
+    },
+    "ats_scoring_weights": {
+      "skills_match": 50,
+      "projects": 30,
+      "education": 10,
+      "soft_skills": 10
+    },
+    "salary_range": {
+      "min": 250000,
+      "max": 600000,
+      "currency": "INR",
+      "lpa": "2.5-6 LPA"
+    },
+    "benefits": [
+      "Remote Work",
+      "Flexible Hours"
+    ],
+    "growth_path": [
+      "Frontend Dev",
+      "Senior Frontend",
+      "UI Lead"
+    ],
+    "certifications_helpful": [
+      "Meta Frontend Developer"
+    ],
+    "selection_process": [
+      "Portfolio Review",
+      "Interview"
+    ],
+    "keywords_for_matching": [
+      "frontend fresher"
+    ],
+    "status": "active"
+  },
+  {
+    "role": "Backend Developer - Fresher",
+    "job_id": "IND_FRESHER_BE_003",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India",
+    "required_skills": [
+      "node.js",
+      "express",
+      "mongodb",
+      "api"
+    ],
+    "preferred_skills": [
+      "golang",
+      "rust",
+      "grpc",
+      "graphql",
+      "redis",
+      "kafka",
+      "elasticsearch"
+    ],
+    "tools_and_technologies": [
+      "IntelliJ/PyCharm",
+      "Docker",
+      "Postman",
+      "AWS/Azure Config",
+      "Datadog",
+      "Swagger"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 1
+    },
+    "responsibilities": [
+      "Design and build scalable RESTful APIs",
+      "Optimize complex database queries",
+      "Implement robust security and data protection",
+      "Integrate data storage and caching solutions"
+    ],
+    "salary_range": {
+      "min": 300000,
+      "max": 700000,
+      "currency": "INR",
+      "lpa": "3-7 LPA"
+    },
+    "ats_scoring_weights": {
+      "skills_match": 50,
+      "projects": 30
+    },
+    "status": "active",
+    "key_competencies": [
+      "System design",
+      "Performance optimization",
+      "Scalability planning",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Adaptability",
+      "Learning attitude",
+      "Ownership mindset",
+      "Curiosity"
+    ]
+  },
+  {
+    "role": "Full Stack Developer - Fresher",
+    "job_id": "IND_FRESHER_FS_004",
+    "department": "Engineering",
+    "required_skills": [
+      "react",
+      "node.js",
+      "mongodb"
+    ],
+    "preferred_skills": [
+      "system architecture",
+      "cloud computing",
+      "graphql",
+      "nosql",
+      "ci/cd understanding"
+    ],
+    "experience": {
+      "min_years": 0
+    },
+    "salary_range": {
+      "min": 350000,
+      "max": 900000,
+      "currency": "INR",
+      "lpa": "3.5-9 LPA"
+    },
+    "status": "active",
+    "tools_and_technologies": [
+      "VS Code",
+      "Docker",
+      "Postman",
+      "Git",
+      "Jira"
+    ],
+    "responsibilities": [
+      "Write robust, scalable, and secure software applications",
+      "Participate in comprehensive code reviews and architecture planning",
+      "Debug complex production issues and performance bottlenecks",
+      "Collaborate dynamically across multidisciplinary agile teams"
+    ],
+    "key_competencies": [
+      "Logical reasoning",
+      "Software engineering principles",
+      "Code modularity",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Adaptability",
+      "Learning attitude",
+      "Ownership mindset",
+      "Curiosity"
+    ]
+  },
+  {
+    "role": "Data Analyst - Fresher",
+    "job_id": "IND_FRESHER_DA_005",
+    "department": "Data",
+    "required_skills": [
+      "excel",
+      "sql",
+      "python"
+    ],
+    "preferred_skills": [
+      "system architecture",
+      "cloud computing",
+      "graphql",
+      "nosql",
+      "ci/cd understanding"
+    ],
+    "salary_range": {
+      "min": 250000,
+      "max": 600000,
+      "currency": "INR",
+      "lpa": "2.5-6 LPA"
+    },
+    "status": "active",
+    "tools_and_technologies": [
+      "VS Code",
+      "Docker",
+      "Postman",
+      "Git",
+      "Jira"
+    ],
+    "responsibilities": [
+      "Write robust, scalable, and secure software applications",
+      "Participate in comprehensive code reviews and architecture planning",
+      "Debug complex production issues and performance bottlenecks",
+      "Collaborate dynamically across multidisciplinary agile teams"
+    ],
+    "key_competencies": [
+      "Logical reasoning",
+      "Software engineering principles",
+      "Code modularity",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Adaptability",
+      "Learning attitude",
+      "Ownership mindset",
+      "Curiosity"
+    ]
+  },
+  {
+    "role": "Data Scientist - Fresher",
+    "job_id": "IND_FRESHER_DS_006",
+    "department": "Data",
+    "required_skills": [
+      "python",
+      "ml",
+      "statistics"
+    ],
+    "preferred_skills": [
+      "tensorflow",
+      "pytorch",
+      "hadoop",
+      "spark",
+      "nlp",
+      "computer vision"
+    ],
+    "salary_range": {
+      "min": 400000,
+      "max": 1200000,
+      "currency": "INR",
+      "lpa": "4-12 LPA"
+    },
+    "status": "active",
+    "tools_and_technologies": [
+      "Jupyter",
+      "Tableau",
+      "AWS SageMaker",
+      "Git",
+      "PowerBI"
+    ],
+    "responsibilities": [
+      "Build and deploy predictive machine learning models",
+      "Analyze large amounts of data to discover trends",
+      "Present information using data visualization techniques",
+      "Propose solutions and strategies to business challenges"
+    ],
+    "key_competencies": [
+      "Analytical thinking",
+      "Mathematical aptitude",
+      "Statistical modeling",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Adaptability",
+      "Learning attitude",
+      "Ownership mindset",
+      "Curiosity"
+    ]
+  },
+  {
+    "role": "DevOps Engineer - Fresher",
+    "job_id": "IND_FRESHER_DEVOPS_007",
+    "department": "Infrastructure",
+    "required_skills": [
+      "linux",
+      "docker",
+      "ci/cd"
+    ],
+    "preferred_skills": [
+      "terraform",
+      "ansible",
+      "prometheus",
+      "grafana",
+      "bash scripting"
+    ],
+    "salary_range": {
+      "min": 400000,
+      "max": 1000000,
+      "currency": "INR",
+      "lpa": "4-10 LPA"
+    },
+    "status": "active",
+    "tools_and_technologies": [
+      "Jenkins",
+      "Kubernetes",
+      "AWS/GCP/Azure",
+      "Docker",
+      "GitLab CI"
+    ],
+    "responsibilities": [
+      "Manage CI/CD deployment pipelines",
+      "Monitor core infrastructure health",
+      "Automate complex provisioning processes",
+      "Ensure strict system security and maximum uptime"
+    ],
+    "key_competencies": [
+      "Process automation",
+      "Infrastructure management",
+      "Reliability engineering",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Adaptability",
+      "Learning attitude",
+      "Ownership mindset",
+      "Curiosity"
+    ]
+  },
+  {
+    "role": "QA Engineer - Fresher",
+    "job_id": "IND_FRESHER_QA_008",
+    "department": "QA",
+    "required_skills": [
+      "testing",
+      "bug tracking"
+    ],
+    "preferred_skills": [
+      "appium",
+      "jmeter",
+      "jenkins",
+      "python scripting",
+      "api testing"
+    ],
+    "salary_range": {
+      "min": 200000,
+      "max": 500000,
+      "currency": "INR",
+      "lpa": "2-5 LPA"
+    },
+    "status": "active",
+    "tools_and_technologies": [
+      "Selenium",
+      "Jira",
+      "Postman",
+      "Cypress",
+      "TestRail"
+    ],
+    "responsibilities": [
+      "Design test automation frameworks",
+      "Write and execute automated UI & API test scripts",
+      "Identify, record and rigorously document bugs",
+      "Perform end-to-end regression testing"
+    ],
+    "key_competencies": [
+      "Attention to detail",
+      "Quality-first mindset",
+      "Boundary testing",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Adaptability",
+      "Learning attitude",
+      "Ownership mindset",
+      "Curiosity"
+    ]
+  },
+  {
+    "role": "UI/UX Designer - Fresher",
+    "job_id": "IND_FRESHER_UIUX_009",
+    "department": "Design",
+    "required_skills": [
+      "figma",
+      "ui/ux"
+    ],
+    "preferred_skills": [
+      "interaction design",
+      "adobe creative suite",
+      "user testing",
+      "information architecture"
+    ],
+    "salary_range": {
+      "min": 250000,
+      "max": 600000,
+      "currency": "INR",
+      "lpa": "2.5-6 LPA"
+    },
+    "status": "active",
+    "tools_and_technologies": [
+      "Figma",
+      "Sketch",
+      "InVision",
+      "Miro",
+      "Zeplin"
+    ],
+    "responsibilities": [
+      "Create intuitive, user-centered application designs",
+      "Design rich wireframes and interactive prototypes",
+      "Conduct iterative user research and usability testing",
+      "Collaborate with frontend developers to ensure design fidelity"
+    ],
+    "key_competencies": [
+      "Empathy for users",
+      "Visual design instinct",
+      "Spatial awareness",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Adaptability",
+      "Learning attitude",
+      "Ownership mindset",
+      "Curiosity"
+    ]
+  },
+  {
+    "role": "AI/ML Engineer - Fresher",
+    "job_id": "IND_FRESHER_AI_010",
+    "department": "AI",
+    "required_skills": [
+      "python",
+      "ml",
+      "deep learning"
+    ],
+    "preferred_skills": [
+      "system architecture",
+      "cloud computing",
+      "graphql",
+      "nosql",
+      "ci/cd understanding"
+    ],
+    "salary_range": {
+      "min": 500000,
+      "max": 1500000,
+      "currency": "INR",
+      "lpa": "5-15 LPA"
+    },
+    "status": "active",
+    "tools_and_technologies": [
+      "VS Code",
+      "Docker",
+      "Postman",
+      "Git",
+      "Jira"
+    ],
+    "responsibilities": [
+      "Write robust, scalable, and secure software applications",
+      "Participate in comprehensive code reviews and architecture planning",
+      "Debug complex production issues and performance bottlenecks",
+      "Collaborate dynamically across multidisciplinary agile teams"
+    ],
+    "key_competencies": [
+      "Logical reasoning",
+      "Software engineering principles",
+      "Code modularity",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Adaptability",
+      "Learning attitude",
+      "Ownership mindset",
+      "Curiosity"
+    ]
+  }
+]

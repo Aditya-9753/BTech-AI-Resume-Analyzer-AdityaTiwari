@@ -1,0 +1,1386 @@
+[
+  {
+    "role": "Engineering Manager / Software Architect",
+    "job_id": "IND_MANAGER_ARCH_001",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Senior leadership role responsible for defining system architecture, managing engineering teams, aligning technical strategy with business goals, and delivering scalable, high-performance systems.",
+    "required_skills": [
+      "system architecture",
+      "architectural design",
+      "technical strategy",
+      "team leadership",
+      "stakeholder management",
+      "cloud architecture",
+      "scalability planning",
+      "performance optimization",
+      "risk assessment",
+      "resource allocation",
+      "budget management",
+      "process optimization",
+      "change management",
+      "business acumen",
+      "executive communication"
+    ],
+    "preferred_skills": [
+      "system architecture",
+      "cloud computing",
+      "graphql",
+      "nosql",
+      "ci/cd understanding"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Docker",
+      "Postman",
+      "Git",
+      "Jira"
+    ],
+    "experience": {
+      "min_years": 10,
+      "max_years": 18,
+      "leadership_experience_years": 5
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (M.Tech / MBA)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Write robust, scalable, and secure software applications",
+      "Participate in comprehensive code reviews and architecture planning",
+      "Debug complex production issues and performance bottlenecks",
+      "Collaborate dynamically across multidisciplinary agile teams",
+      "Lead multiple engineering teams and managers",
+      "Mentor senior engineers, leads, and managers"
+    ],
+    "key_competencies": [
+      "Logical reasoning",
+      "Software engineering principles",
+      "Code modularity",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Negotiation skills",
+      "Conflict resolution",
+      "Visionary thinking",
+      "Emotional intelligence"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale distributed systems",
+        "Cloud-native architectures",
+        "High-traffic applications",
+        "Enterprise system design",
+        "Cross-team technical initiatives"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture_expertise": 25,
+      "leadership": 20,
+      "experience": 20,
+      "system_design": 15,
+      "business_alignment": 10,
+      "certifications": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 2500000,
+      "max": 8000000,
+      "currency": "INR",
+      "lpa": "25-80 LPA+"
+    },
+    "benefits": [
+      "Stock options (ESOPs)",
+      "Health insurance (family)",
+      "Performance bonus",
+      "Leadership training programs",
+      "Flexible work arrangements",
+      "Paid sabbaticals"
+    ],
+    "growth_path": [
+      "Senior Engineering Manager",
+      "Director of Engineering",
+      "VP of Engineering",
+      "Chief Technology Officer (CTO)"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect - Professional",
+      "TOGAF Certified",
+      "PMP (Project Management Professional)",
+      "CISSP",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Executive Resume Screening",
+      "Architecture Design Round",
+      "Leadership & People Management Round",
+      "System Design (Scalability) Round",
+      "Business Strategy Discussion",
+      "Final Executive Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Team productivity and retention",
+      "Delivery timelines",
+      "Cost optimization",
+      "Innovation impact",
+      "Stakeholder satisfaction"
+    ],
+    "keywords_for_matching": [
+      "engineering manager",
+      "software architect",
+      "technical architect",
+      "engineering leader",
+      "director engineering",
+      "cto track"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Manager - Frontend Developer",
+    "job_id": "IND_BBF8C773",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Senior leadership role responsible for defining system architecture, managing engineering teams, aligning technical strategy with business goals, and delivering scalable, high-performance systems.",
+    "required_skills": [
+      "javascript",
+      "react",
+      "html",
+      "css",
+      "vue",
+      "frontend architecture"
+    ],
+    "preferred_skills": [
+      "typescript",
+      "next.js",
+      "tailwind css",
+      "webpack",
+      "jest",
+      "web performance"
+    ],
+    "tools_and_technologies": [
+      "VS Code",
+      "Figma",
+      "Chrome DevTools",
+      "npm",
+      "Postman",
+      "Lighthouse"
+    ],
+    "experience": {
+      "min_years": 10,
+      "max_years": 18,
+      "leadership_experience_years": 5
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (M.Tech / MBA)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Develop user-facing responsive features",
+      "Build reusable frontend components",
+      "Ensure technical feasibility of UI/UX designs",
+      "Optimize client-side application for maximum speed",
+      "Lead multiple engineering teams and managers",
+      "Mentor senior engineers, leads, and managers"
+    ],
+    "key_competencies": [
+      "Pixel-perfect attention to detail",
+      "User-centric mindset",
+      "Cross-browser compatibility",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Negotiation skills",
+      "Conflict resolution",
+      "Visionary thinking",
+      "Emotional intelligence"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale distributed systems",
+        "Cloud-native architectures",
+        "High-traffic applications",
+        "Enterprise system design",
+        "Cross-team technical initiatives"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture_expertise": 25,
+      "leadership": 20,
+      "experience": 20,
+      "system_design": 15,
+      "business_alignment": 10,
+      "certifications": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 2500000,
+      "max": 8000000,
+      "currency": "INR",
+      "lpa": "25-80 LPA+"
+    },
+    "benefits": [
+      "Stock options (ESOPs)",
+      "Health insurance (family)",
+      "Performance bonus",
+      "Leadership training programs",
+      "Flexible work arrangements",
+      "Paid sabbaticals"
+    ],
+    "growth_path": [
+      "Senior Engineering Manager",
+      "Director of Engineering",
+      "VP of Engineering",
+      "Chief Technology Officer (CTO)"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect - Professional",
+      "TOGAF Certified",
+      "PMP (Project Management Professional)",
+      "CISSP",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Executive Resume Screening",
+      "Architecture Design Round",
+      "Leadership & People Management Round",
+      "System Design (Scalability) Round",
+      "Business Strategy Discussion",
+      "Final Executive Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Team productivity and retention",
+      "Delivery timelines",
+      "Cost optimization",
+      "Innovation impact",
+      "Stakeholder satisfaction"
+    ],
+    "keywords_for_matching": [
+      "frontend developer",
+      "manager",
+      "hiring",
+      "javascript",
+      "react"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Manager - Backend Engineer",
+    "job_id": "IND_20BC2F60",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Senior leadership role responsible for defining system architecture, managing engineering teams, aligning technical strategy with business goals, and delivering scalable, high-performance systems.",
+    "required_skills": [
+      "python",
+      "java",
+      "node.js",
+      "sql",
+      "apis",
+      "system design"
+    ],
+    "preferred_skills": [
+      "golang",
+      "rust",
+      "grpc",
+      "graphql",
+      "redis",
+      "kafka",
+      "elasticsearch"
+    ],
+    "tools_and_technologies": [
+      "IntelliJ/PyCharm",
+      "Docker",
+      "Postman",
+      "AWS/Azure Config",
+      "Datadog",
+      "Swagger"
+    ],
+    "experience": {
+      "min_years": 10,
+      "max_years": 18,
+      "leadership_experience_years": 5
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (M.Tech / MBA)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Design and build scalable RESTful APIs",
+      "Optimize complex database queries",
+      "Implement robust security and data protection",
+      "Integrate data storage and caching solutions",
+      "Lead multiple engineering teams and managers",
+      "Mentor senior engineers, leads, and managers"
+    ],
+    "key_competencies": [
+      "System design",
+      "Performance optimization",
+      "Scalability planning",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Negotiation skills",
+      "Conflict resolution",
+      "Visionary thinking",
+      "Emotional intelligence"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale distributed systems",
+        "Cloud-native architectures",
+        "High-traffic applications",
+        "Enterprise system design",
+        "Cross-team technical initiatives"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture_expertise": 25,
+      "leadership": 20,
+      "experience": 20,
+      "system_design": 15,
+      "business_alignment": 10,
+      "certifications": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 2500000,
+      "max": 8000000,
+      "currency": "INR",
+      "lpa": "25-80 LPA+"
+    },
+    "benefits": [
+      "Stock options (ESOPs)",
+      "Health insurance (family)",
+      "Performance bonus",
+      "Leadership training programs",
+      "Flexible work arrangements",
+      "Paid sabbaticals"
+    ],
+    "growth_path": [
+      "Senior Engineering Manager",
+      "Director of Engineering",
+      "VP of Engineering",
+      "Chief Technology Officer (CTO)"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect - Professional",
+      "TOGAF Certified",
+      "PMP (Project Management Professional)",
+      "CISSP",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Executive Resume Screening",
+      "Architecture Design Round",
+      "Leadership & People Management Round",
+      "System Design (Scalability) Round",
+      "Business Strategy Discussion",
+      "Final Executive Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Team productivity and retention",
+      "Delivery timelines",
+      "Cost optimization",
+      "Innovation impact",
+      "Stakeholder satisfaction"
+    ],
+    "keywords_for_matching": [
+      "backend engineer",
+      "manager",
+      "hiring",
+      "python",
+      "java"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Manager - Data Scientist",
+    "job_id": "IND_361CDB52",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Senior leadership role responsible for defining system architecture, managing engineering teams, aligning technical strategy with business goals, and delivering scalable, high-performance systems.",
+    "required_skills": [
+      "python",
+      "machine learning",
+      "sql",
+      "pandas",
+      "data analysis"
+    ],
+    "preferred_skills": [
+      "tensorflow",
+      "pytorch",
+      "hadoop",
+      "spark",
+      "nlp",
+      "computer vision"
+    ],
+    "tools_and_technologies": [
+      "Jupyter",
+      "Tableau",
+      "AWS SageMaker",
+      "Git",
+      "PowerBI"
+    ],
+    "experience": {
+      "min_years": 10,
+      "max_years": 18,
+      "leadership_experience_years": 5
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (M.Tech / MBA)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Build and deploy predictive machine learning models",
+      "Analyze large amounts of data to discover trends",
+      "Present information using data visualization techniques",
+      "Propose solutions and strategies to business challenges",
+      "Lead multiple engineering teams and managers",
+      "Mentor senior engineers, leads, and managers"
+    ],
+    "key_competencies": [
+      "Analytical thinking",
+      "Mathematical aptitude",
+      "Statistical modeling",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Negotiation skills",
+      "Conflict resolution",
+      "Visionary thinking",
+      "Emotional intelligence"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale distributed systems",
+        "Cloud-native architectures",
+        "High-traffic applications",
+        "Enterprise system design",
+        "Cross-team technical initiatives"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture_expertise": 25,
+      "leadership": 20,
+      "experience": 20,
+      "system_design": 15,
+      "business_alignment": 10,
+      "certifications": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 2500000,
+      "max": 8000000,
+      "currency": "INR",
+      "lpa": "25-80 LPA+"
+    },
+    "benefits": [
+      "Stock options (ESOPs)",
+      "Health insurance (family)",
+      "Performance bonus",
+      "Leadership training programs",
+      "Flexible work arrangements",
+      "Paid sabbaticals"
+    ],
+    "growth_path": [
+      "Senior Engineering Manager",
+      "Director of Engineering",
+      "VP of Engineering",
+      "Chief Technology Officer (CTO)"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect - Professional",
+      "TOGAF Certified",
+      "PMP (Project Management Professional)",
+      "CISSP",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Executive Resume Screening",
+      "Architecture Design Round",
+      "Leadership & People Management Round",
+      "System Design (Scalability) Round",
+      "Business Strategy Discussion",
+      "Final Executive Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Team productivity and retention",
+      "Delivery timelines",
+      "Cost optimization",
+      "Innovation impact",
+      "Stakeholder satisfaction"
+    ],
+    "keywords_for_matching": [
+      "data scientist",
+      "manager",
+      "hiring",
+      "python",
+      "machine learning"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Manager - QA Automation Engineer",
+    "job_id": "IND_4C01F143",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Senior leadership role responsible for defining system architecture, managing engineering teams, aligning technical strategy with business goals, and delivering scalable, high-performance systems.",
+    "required_skills": [
+      "selenium",
+      "cypress",
+      "automation",
+      "testing",
+      "quality assurance"
+    ],
+    "preferred_skills": [
+      "appium",
+      "jmeter",
+      "jenkins",
+      "python scripting",
+      "api testing"
+    ],
+    "tools_and_technologies": [
+      "Selenium",
+      "Jira",
+      "Postman",
+      "Cypress",
+      "TestRail"
+    ],
+    "experience": {
+      "min_years": 10,
+      "max_years": 18,
+      "leadership_experience_years": 5
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (M.Tech / MBA)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Design test automation frameworks",
+      "Write and execute automated UI & API test scripts",
+      "Identify, record and rigorously document bugs",
+      "Perform end-to-end regression testing",
+      "Lead multiple engineering teams and managers",
+      "Mentor senior engineers, leads, and managers"
+    ],
+    "key_competencies": [
+      "Attention to detail",
+      "Quality-first mindset",
+      "Boundary testing",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Negotiation skills",
+      "Conflict resolution",
+      "Visionary thinking",
+      "Emotional intelligence"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale distributed systems",
+        "Cloud-native architectures",
+        "High-traffic applications",
+        "Enterprise system design",
+        "Cross-team technical initiatives"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture_expertise": 25,
+      "leadership": 20,
+      "experience": 20,
+      "system_design": 15,
+      "business_alignment": 10,
+      "certifications": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 2500000,
+      "max": 8000000,
+      "currency": "INR",
+      "lpa": "25-80 LPA+"
+    },
+    "benefits": [
+      "Stock options (ESOPs)",
+      "Health insurance (family)",
+      "Performance bonus",
+      "Leadership training programs",
+      "Flexible work arrangements",
+      "Paid sabbaticals"
+    ],
+    "growth_path": [
+      "Senior Engineering Manager",
+      "Director of Engineering",
+      "VP of Engineering",
+      "Chief Technology Officer (CTO)"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect - Professional",
+      "TOGAF Certified",
+      "PMP (Project Management Professional)",
+      "CISSP",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Executive Resume Screening",
+      "Architecture Design Round",
+      "Leadership & People Management Round",
+      "System Design (Scalability) Round",
+      "Business Strategy Discussion",
+      "Final Executive Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Team productivity and retention",
+      "Delivery timelines",
+      "Cost optimization",
+      "Innovation impact",
+      "Stakeholder satisfaction"
+    ],
+    "keywords_for_matching": [
+      "qa automation engineer",
+      "manager",
+      "hiring",
+      "selenium",
+      "cypress"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Manager - DevOps Engineer",
+    "job_id": "IND_0558AD17",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Senior leadership role responsible for defining system architecture, managing engineering teams, aligning technical strategy with business goals, and delivering scalable, high-performance systems.",
+    "required_skills": [
+      "aws",
+      "docker",
+      "kubernetes",
+      "ci/cd",
+      "linux"
+    ],
+    "preferred_skills": [
+      "terraform",
+      "ansible",
+      "prometheus",
+      "grafana",
+      "bash scripting"
+    ],
+    "tools_and_technologies": [
+      "Jenkins",
+      "Kubernetes",
+      "AWS/GCP/Azure",
+      "Docker",
+      "GitLab CI"
+    ],
+    "experience": {
+      "min_years": 10,
+      "max_years": 18,
+      "leadership_experience_years": 5
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (M.Tech / MBA)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Manage CI/CD deployment pipelines",
+      "Monitor core infrastructure health",
+      "Automate complex provisioning processes",
+      "Ensure strict system security and maximum uptime",
+      "Lead multiple engineering teams and managers",
+      "Mentor senior engineers, leads, and managers"
+    ],
+    "key_competencies": [
+      "Process automation",
+      "Infrastructure management",
+      "Reliability engineering",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Negotiation skills",
+      "Conflict resolution",
+      "Visionary thinking",
+      "Emotional intelligence"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale distributed systems",
+        "Cloud-native architectures",
+        "High-traffic applications",
+        "Enterprise system design",
+        "Cross-team technical initiatives"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture_expertise": 25,
+      "leadership": 20,
+      "experience": 20,
+      "system_design": 15,
+      "business_alignment": 10,
+      "certifications": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 2500000,
+      "max": 8000000,
+      "currency": "INR",
+      "lpa": "25-80 LPA+"
+    },
+    "benefits": [
+      "Stock options (ESOPs)",
+      "Health insurance (family)",
+      "Performance bonus",
+      "Leadership training programs",
+      "Flexible work arrangements",
+      "Paid sabbaticals"
+    ],
+    "growth_path": [
+      "Senior Engineering Manager",
+      "Director of Engineering",
+      "VP of Engineering",
+      "Chief Technology Officer (CTO)"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect - Professional",
+      "TOGAF Certified",
+      "PMP (Project Management Professional)",
+      "CISSP",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Executive Resume Screening",
+      "Architecture Design Round",
+      "Leadership & People Management Round",
+      "System Design (Scalability) Round",
+      "Business Strategy Discussion",
+      "Final Executive Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Team productivity and retention",
+      "Delivery timelines",
+      "Cost optimization",
+      "Innovation impact",
+      "Stakeholder satisfaction"
+    ],
+    "keywords_for_matching": [
+      "devops engineer",
+      "manager",
+      "hiring",
+      "aws",
+      "docker"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Manager - Product Manager",
+    "job_id": "IND_B58590C1",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Senior leadership role responsible for defining system architecture, managing engineering teams, aligning technical strategy with business goals, and delivering scalable, high-performance systems.",
+    "required_skills": [
+      "agile",
+      "scrum",
+      "product strategy",
+      "jira",
+      "communication"
+    ],
+    "preferred_skills": [
+      "data analytics",
+      "b2b product scaling",
+      "growth hacking",
+      "ux principles"
+    ],
+    "tools_and_technologies": [
+      "Jira",
+      "Confluence",
+      "Mixpanel",
+      "Figma",
+      "Notion"
+    ],
+    "experience": {
+      "min_years": 10,
+      "max_years": 18,
+      "leadership_experience_years": 5
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (M.Tech / MBA)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Define product strategy and roadmap timelines",
+      "Gather and prioritize strict product requirements",
+      "Work closely with engineering, marketing and support",
+      "Ensure product delivery aligns with core business goals",
+      "Lead multiple engineering teams and managers",
+      "Mentor senior engineers, leads, and managers"
+    ],
+    "key_competencies": [
+      "Strategic thinking",
+      "Cross-functional leadership",
+      "Stakeholder management",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Negotiation skills",
+      "Conflict resolution",
+      "Visionary thinking",
+      "Emotional intelligence"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale distributed systems",
+        "Cloud-native architectures",
+        "High-traffic applications",
+        "Enterprise system design",
+        "Cross-team technical initiatives"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture_expertise": 25,
+      "leadership": 20,
+      "experience": 20,
+      "system_design": 15,
+      "business_alignment": 10,
+      "certifications": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 2500000,
+      "max": 8000000,
+      "currency": "INR",
+      "lpa": "25-80 LPA+"
+    },
+    "benefits": [
+      "Stock options (ESOPs)",
+      "Health insurance (family)",
+      "Performance bonus",
+      "Leadership training programs",
+      "Flexible work arrangements",
+      "Paid sabbaticals"
+    ],
+    "growth_path": [
+      "Senior Engineering Manager",
+      "Director of Engineering",
+      "VP of Engineering",
+      "Chief Technology Officer (CTO)"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect - Professional",
+      "TOGAF Certified",
+      "PMP (Project Management Professional)",
+      "CISSP",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Executive Resume Screening",
+      "Architecture Design Round",
+      "Leadership & People Management Round",
+      "System Design (Scalability) Round",
+      "Business Strategy Discussion",
+      "Final Executive Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Team productivity and retention",
+      "Delivery timelines",
+      "Cost optimization",
+      "Innovation impact",
+      "Stakeholder satisfaction"
+    ],
+    "keywords_for_matching": [
+      "product manager",
+      "manager",
+      "hiring",
+      "agile",
+      "scrum"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Manager - UI/UX Designer",
+    "job_id": "IND_676A4C49",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Senior leadership role responsible for defining system architecture, managing engineering teams, aligning technical strategy with business goals, and delivering scalable, high-performance systems.",
+    "required_skills": [
+      "figma",
+      "wireframing",
+      "prototyping",
+      "user research"
+    ],
+    "preferred_skills": [
+      "interaction design",
+      "adobe creative suite",
+      "user testing",
+      "information architecture"
+    ],
+    "tools_and_technologies": [
+      "Figma",
+      "Sketch",
+      "InVision",
+      "Miro",
+      "Zeplin"
+    ],
+    "experience": {
+      "min_years": 10,
+      "max_years": 18,
+      "leadership_experience_years": 5
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (M.Tech / MBA)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Create intuitive, user-centered application designs",
+      "Design rich wireframes and interactive prototypes",
+      "Conduct iterative user research and usability testing",
+      "Collaborate with frontend developers to ensure design fidelity",
+      "Lead multiple engineering teams and managers",
+      "Mentor senior engineers, leads, and managers"
+    ],
+    "key_competencies": [
+      "Empathy for users",
+      "Visual design instinct",
+      "Spatial awareness",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Negotiation skills",
+      "Conflict resolution",
+      "Visionary thinking",
+      "Emotional intelligence"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale distributed systems",
+        "Cloud-native architectures",
+        "High-traffic applications",
+        "Enterprise system design",
+        "Cross-team technical initiatives"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture_expertise": 25,
+      "leadership": 20,
+      "experience": 20,
+      "system_design": 15,
+      "business_alignment": 10,
+      "certifications": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 2500000,
+      "max": 8000000,
+      "currency": "INR",
+      "lpa": "25-80 LPA+"
+    },
+    "benefits": [
+      "Stock options (ESOPs)",
+      "Health insurance (family)",
+      "Performance bonus",
+      "Leadership training programs",
+      "Flexible work arrangements",
+      "Paid sabbaticals"
+    ],
+    "growth_path": [
+      "Senior Engineering Manager",
+      "Director of Engineering",
+      "VP of Engineering",
+      "Chief Technology Officer (CTO)"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect - Professional",
+      "TOGAF Certified",
+      "PMP (Project Management Professional)",
+      "CISSP",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Executive Resume Screening",
+      "Architecture Design Round",
+      "Leadership & People Management Round",
+      "System Design (Scalability) Round",
+      "Business Strategy Discussion",
+      "Final Executive Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Team productivity and retention",
+      "Delivery timelines",
+      "Cost optimization",
+      "Innovation impact",
+      "Stakeholder satisfaction"
+    ],
+    "keywords_for_matching": [
+      "ui/ux designer",
+      "manager",
+      "hiring",
+      "figma",
+      "wireframing"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Manager - Business Analyst",
+    "job_id": "IND_88164A20",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Senior leadership role responsible for defining system architecture, managing engineering teams, aligning technical strategy with business goals, and delivering scalable, high-performance systems.",
+    "required_skills": [
+      "sql",
+      "excel",
+      "requirements gathering",
+      "communication"
+    ],
+    "preferred_skills": [
+      "powerbi",
+      "tableau",
+      "advanced excel",
+      "agile methodologies",
+      "process modeling"
+    ],
+    "tools_and_technologies": [
+      "Excel",
+      "SQL Developer",
+      "Jira",
+      "Lucidchart",
+      "Salesforce"
+    ],
+    "experience": {
+      "min_years": 10,
+      "max_years": 18,
+      "leadership_experience_years": 5
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (M.Tech / MBA)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Analyze complex business needs and technical requirements",
+      "Create detailed business analysis and outlining core problems",
+      "Perform data mapping strategy and technical forecasting",
+      "Act as a liaison between business and technical teams",
+      "Lead multiple engineering teams and managers",
+      "Mentor senior engineers, leads, and managers"
+    ],
+    "key_competencies": [
+      "Business acumen",
+      "Requirements gathering",
+      "Risk analysis",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Negotiation skills",
+      "Conflict resolution",
+      "Visionary thinking",
+      "Emotional intelligence"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale distributed systems",
+        "Cloud-native architectures",
+        "High-traffic applications",
+        "Enterprise system design",
+        "Cross-team technical initiatives"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture_expertise": 25,
+      "leadership": 20,
+      "experience": 20,
+      "system_design": 15,
+      "business_alignment": 10,
+      "certifications": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 2500000,
+      "max": 8000000,
+      "currency": "INR",
+      "lpa": "25-80 LPA+"
+    },
+    "benefits": [
+      "Stock options (ESOPs)",
+      "Health insurance (family)",
+      "Performance bonus",
+      "Leadership training programs",
+      "Flexible work arrangements",
+      "Paid sabbaticals"
+    ],
+    "growth_path": [
+      "Senior Engineering Manager",
+      "Director of Engineering",
+      "VP of Engineering",
+      "Chief Technology Officer (CTO)"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect - Professional",
+      "TOGAF Certified",
+      "PMP (Project Management Professional)",
+      "CISSP",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Executive Resume Screening",
+      "Architecture Design Round",
+      "Leadership & People Management Round",
+      "System Design (Scalability) Round",
+      "Business Strategy Discussion",
+      "Final Executive Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Team productivity and retention",
+      "Delivery timelines",
+      "Cost optimization",
+      "Innovation impact",
+      "Stakeholder satisfaction"
+    ],
+    "keywords_for_matching": [
+      "business analyst",
+      "manager",
+      "hiring",
+      "sql",
+      "excel"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  },
+  {
+    "role": "Manager - Security Engineer",
+    "job_id": "IND_2AAD1472",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "location": "India (Hybrid/On-site)",
+    "description": "Senior leadership role responsible for defining system architecture, managing engineering teams, aligning technical strategy with business goals, and delivering scalable, high-performance systems.",
+    "required_skills": [
+      "cybersecurity",
+      "penetration testing",
+      "network security",
+      "compliance"
+    ],
+    "preferred_skills": [
+      "ethical hacking",
+      "cissp",
+      "owasp",
+      "cloud security",
+      "cryptography"
+    ],
+    "tools_and_technologies": [
+      "Kali Linux",
+      "Burp Suite",
+      "Wireshark",
+      "Metasploit",
+      "Nessus"
+    ],
+    "experience": {
+      "min_years": 10,
+      "max_years": 18,
+      "leadership_experience_years": 5
+    },
+    "education": {
+      "minimum": "Bachelor's Degree",
+      "preferred": "Master's Degree (M.Tech / MBA)",
+      "preferred_fields": [
+        "Computer Science",
+        "Software Engineering",
+        "Information Systems"
+      ]
+    },
+    "responsibilities": [
+      "Actively identify vulnerabilities in the software stack",
+      "Perform complex penetration testing",
+      "Implement strict security policies and protocols",
+      "Monitor network telemetry for immediate security breaches",
+      "Lead multiple engineering teams and managers",
+      "Mentor senior engineers, leads, and managers"
+    ],
+    "key_competencies": [
+      "Risk assessment",
+      "Threat modeling",
+      "Forensic analysis",
+      "Communication",
+      "Problem solving"
+    ],
+    "soft_skills": [
+      "Leadership presence",
+      "Negotiation skills",
+      "Conflict resolution",
+      "Visionary thinking",
+      "Emotional intelligence"
+    ],
+    "project_requirements": {
+      "minimum_projects": 5,
+      "preferred_projects": 10,
+      "project_types": [
+        "Large-scale distributed systems",
+        "Cloud-native architectures",
+        "High-traffic applications",
+        "Enterprise system design",
+        "Cross-team technical initiatives"
+      ]
+    },
+    "ats_scoring_weights": {
+      "architecture_expertise": 25,
+      "leadership": 20,
+      "experience": 20,
+      "system_design": 15,
+      "business_alignment": 10,
+      "certifications": 5,
+      "soft_skills": 5
+    },
+    "salary_range": {
+      "min": 2500000,
+      "max": 8000000,
+      "currency": "INR",
+      "lpa": "25-80 LPA+"
+    },
+    "benefits": [
+      "Stock options (ESOPs)",
+      "Health insurance (family)",
+      "Performance bonus",
+      "Leadership training programs",
+      "Flexible work arrangements",
+      "Paid sabbaticals"
+    ],
+    "growth_path": [
+      "Senior Engineering Manager",
+      "Director of Engineering",
+      "VP of Engineering",
+      "Chief Technology Officer (CTO)"
+    ],
+    "certifications_helpful": [
+      "AWS Solutions Architect - Professional",
+      "TOGAF Certified",
+      "PMP (Project Management Professional)",
+      "CISSP",
+      "Azure Solutions Architect Expert"
+    ],
+    "selection_process": [
+      "Executive Resume Screening",
+      "Architecture Design Round",
+      "Leadership & People Management Round",
+      "System Design (Scalability) Round",
+      "Business Strategy Discussion",
+      "Final Executive Interview"
+    ],
+    "performance_metrics": [
+      "System scalability and uptime",
+      "Team productivity and retention",
+      "Delivery timelines",
+      "Cost optimization",
+      "Innovation impact",
+      "Stakeholder satisfaction"
+    ],
+    "keywords_for_matching": [
+      "security engineer",
+      "manager",
+      "hiring",
+      "cybersecurity",
+      "penetration testing"
+    ],
+    "status": "active",
+    "created_at": "2026-03-23"
+  }
+]
